@@ -1,0 +1,56 @@
+{
+ "built_utc": "2026-12-19 14:22",
+ "seconds": 186,
+ "size_bytes": 10294949,
+ "programmes": 141697,
+ "sources": {
+  "pluto": true,
+  "samsung": true,
+  "roku": true,
+  "dk1": true,
+  "grab": true,
+  "uk1": true,
+  "de1": true,
+  "us2": true,
+  "ussports": true,
+  "all": true,
+  "plex": true
+ },
+ "matched_by_source": {
+  "pluto": 1141,
+  "samsung": 10,
+  "roku": 1,
+  "dk1": 6,
+  "grab": 69,
+  "uk1": 28,
+  "de1": 49,
+  "us2": 93,
+  "all": 1275,
+  "grab:name": 2,
+  "uk1:name": 29,
+  "de1:name": 1,
+  "us2:name": 57,
+  "all:name": 299,
+  "plex:name": 21,
+  "roku:name": 57,
+  "pluto:name": 16,
+  "samsung:name": 97
+ },
+ "lists": {
+  "iptv-org-dansk-all.m3u": {
+   "tvg_ids": 148,
+   "with_guide": 144,
+   "with_programmes_today": 144
+  },
+  "sport.m3u": {
+   "tvg_ids": 507,
+   "with_guide": 251,
+   "with_programmes_today": 251
+  },
+  "iptv-org-index-all.m3u": {
+   "tvg_ids": 10397,
+   "with_guide": 3251,
+   "with_programmes_today": 3251
+  }
+ }
+}
