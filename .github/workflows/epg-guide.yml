@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: epg-guide
@@ -23,41 +23,72 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
+      - name: Kør lokale regressionstests
+        run: python3 -B -m unittest discover -s .iptv-sync
+
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: iptv-org/epg grabber (manglende danske og sportskanaler, .iptv-sync/grab.channels.xml)
         continue-on-error: true
         timeout-minutes: 8
         run: |
           mkdir -p /tmp/out
-          git clone -q --depth 1 https://github.com/iptv-org/epg.git /tmp/iptv-epg
+          python3 .iptv-sync/build_guide.py --prepare-grab /tmp/active.channels.xml
+          test -s /tmp/active.channels.xml || exit 0
+          git init -q /tmp/iptv-epg
           cd /tmp/iptv-epg
+          git fetch -q --depth 1 https://github.com/iptv-org/epg.git 18a2deaaf320195117cd76e16fb8cc009f12b312
+          git checkout -q --detach FETCH_HEAD
           npm ci --no-audit --no-fund --loglevel=error
-          timeout 360 npm run grab --- --channels="$GITHUB_WORKSPACE/.iptv-sync/grab.channels.xml" --output=/tmp/out/grab.xml --days=2 --maxConnections=10 || true
-          ls -la /tmp/out
+          timeout 360 npm run grab -- --channels=/tmp/active.channels.xml --output=/tmp/grab.xml --days=2 --maxConnections=10
+          mv /tmp/grab.xml /tmp/out/grab.xml
 
       - name: Byg guide.xml.gz
         run: |
           mkdir -p /tmp/out
           python3 .iptv-sync/build_guide.py --repo-dir . --out /tmp/out/guide.xml.gz --report /tmp/out/guide-report.json
 
+      - uses: actions/upload-artifact@v4
+        with:
+          name: guide
+          path: |
+            /tmp/out/guide.xml.gz
+            /tmp/out/guide-report.json
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: guide
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: guide
+          path: /tmp/out
+
       - name: Udgiv på branchen epg
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cd /tmp/out
-          rm -f grab.xml
+          gzip -t guide.xml.gz
+          test -s guide-report.json
           printf '# EPG\n\nAutogenereret af .github/workflows/epg-guide.yml på main. Brug i Kodi IPTV Simple (epgUrl):\n\nhttps://raw.githubusercontent.com/%s/epg/guide.xml.gz\n\nTal: guide-report.json\n' "$GITHUB_REPOSITORY" > README.md
           git init -q -b epg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
+          git add README.md guide.xml.gz guide-report.json
           git commit -qm "EPG guide $(date -u '+%Y-%m-%d %H:%M') UTC"
           git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" epg

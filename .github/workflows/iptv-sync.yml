@@ -27,8 +27,18 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Kør lokale regressionstests
+        run: python3 -B -m unittest discover -s .iptv-sync
+
       - name: Opdater playlister
         run: python3 .iptv-sync/sync.py --in-place --check-links
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sync-report
+          path: .iptv-sync/report.json
+          include-hidden-files: true
+          retention-days: 7
 
       - name: Commit og push hvis listerne er ændret
         run: |
@@ -38,6 +48,6 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '*.m3u' .iptv-sync
+          git add -A -- '*.m3u' .iptv-sync/state .iptv-sync/report.json
           git commit -m "Auto-opdatering af IPTV-lister fra iptv-org ($(date -u +%Y-%m-%d))"
           git push

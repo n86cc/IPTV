@@ -5,10 +5,10 @@ sync.py - keep n86cc/IPTV playlists in step with iptv-org, keeping Bro's format,
 
 Playlists (target file <- iptv-org source):
   iptv-org-dansk-all.m3u  <- countries/dk.m3u
-        every entry gets group-title="Danske kanaler", header #EXTM3U (CRLF kept)
+        every entry gets group-title="Danske kanaler", header #EXTM3U
   iptv-org-index-all.m3u  <- index.m3u
-        every channel written once as group-title="Alle IPTV-kanaler" and then once per
-        category (upstream "A;B;C" split on ';', "Undefined" -> "General");
+        each channel published in its first category, full categories retained in state
+        (upstream "A;B;C" split on ';', "Undefined" -> "General");
         his header line (#EXTM3U x-tvg-url=...) is kept
   (main group names are TARGETS[...]["main"]; the old name "All" is still read)
   sport.m3u               <- categories/sports.m3u  UNION  index.m3u entries
@@ -38,7 +38,7 @@ Link check (--check-links, used by the workflow):
     reached counts as UNSURE).
   * ALIVE  : final HTTP status < 400, and also 401/403/451 (token/geo
              protected - it may work from Denmark/Kodi, so it is kept)
-    UNSURE : 429 (rate limited) and non-http URLs (rtmp, udp ...) - kept,
+    UNSURE : 429, empty/HTML responses, invalid HLS, non-http URLs - kept,
              fail counter untouched
     DEAD   : 404/410/other 4xx, 5xx, DNS/connection errors, timeouts.
   * a failing URL is retried twice in the same run (after 5 s and 20 s, 15 s
@@ -65,13 +65,15 @@ Usage:
   python3 sync.py --repo-dir ~/IPTV --upstream-dir DIR --out DIR --state DIR
   python3 sync.py --pure                     # plain regeneration from upstream
   python3 sync.py --only sport.m3u ...
-Line endings follow his current file (dansk = CRLF, index/sport = LF).
+Line endings follow his current file.
 In-place mode writes playlists in the repo, state in .iptv-sync/state/ and
 .iptv-sync/report.json. A one-time .iptv-sync/seed/<list>.m3u is merged into
 the hidden set (fail count 1) and then deleted.
-Stdlib only, deterministic output (no timestamps in playlists or state).
+Stdlib only, deterministic output.
 """
-import argparse, json, os, re, ssl, sys, threading, time, urllib.parse, urllib.request
+import argparse, datetime as dt, json, os, re, ssl, threading, time, urllib.parse, urllib.request
+from collections import Counter, deque
+from zoneinfo import ZoneInfo
 from concurrent.futures import ThreadPoolExecutor
 
 UP = "https://iptv-org.github.io/iptv/"
@@ -290,7 +292,11 @@ def union_category(main_text, index_text, cat):
     nl = "\r\n" if "\r\n" in main_text else "\n"
     header, mb = parse_blocks(main_text)
     _, ib = parse_blocks(index_text)
-    urls = {b[-1] for b in mb}
+    unique = {}
+    for block in mb:
+        unique.setdefault(block[-1], block)
+    mb = list(unique.values())
+    urls = set(unique)
     pos = {b[-1]: i for i, b in enumerate(mb)}
     after = {}
     prev = -1
@@ -301,7 +307,7 @@ def union_category(main_text, index_text, cat):
             continue
         n_cat += 1
         if b[-1] in urls:
-            prev = pos[b[-1]]
+            prev = pos.get(b[-1], prev)
             continue
         urls.add(b[-1])
         after.setdefault(prev, []).append(b)
@@ -331,10 +337,10 @@ _host_lock = threading.Lock()
 
 def headers_for(u):
     h = {}
-    txt = u["attrs"] + " " + " ".join(u["extra"])
-    m = re.search(r'http-user-agent="([^"]*)"', u["attrs"]) or re.search(r"#EXTVLCOPT:http-user-agent=(.*)", "\n".join(u["extra"]))
+    extra = "\n".join(u["extra"])
+    m = re.search(r'http-user-agent="([^"]*)"', u["attrs"]) or re.search(r"#EXTVLCOPT:http-user-agent=(.*)", extra)
     h["User-Agent"] = m.group(1).strip() if m else CHROME_UA
-    m = re.search(r'http-referrer="([^"]*)"', u["attrs"]) or re.search(r"#EXTVLCOPT:http-referrer=(.*)", "\n".join(u["extra"]))
+    m = re.search(r'http-referrer="([^"]*)"', u["attrs"]) or re.search(r"#EXTVLCOPT:http-referrer=(.*)", extra)
     if m and m.group(1).strip():
         h["Referer"] = m.group(1).strip()
     return h
@@ -351,27 +357,43 @@ _deadline = [float("inf")]
 
 def _sem(host):
     with _host_lock:
-        return _host_sem.setdefault(host or "", threading.BoundedSemaphore(PER_HOST))
+        if host not in _host_sem:
+            _host_sem[host] = threading.BoundedSemaphore(PER_HOST)
+        return _host_sem[host]
 
 
 def check_url(url, hdrs, timeout):
     """Return 'alive', 'unsure' or 'dead:<reason>'. Redirects are followed by
     hand (max 5 hops) so each hop only holds its own host's slot."""
     for hop in range(6):
-        p = urllib.parse.urlsplit(url)
+        try:
+            p = urllib.parse.urlsplit(url)
+        except ValueError:
+            return "unsure"
         if p.scheme not in ("http", "https"):
             return "unsure"
-        if time.time() > _deadline[0]:
+        if time.monotonic() > _deadline[0]:
             return "unsure"  # out of time budget: don't count as a failure
         with _sem(p.hostname):
+            remaining = _deadline[0] - time.monotonic()
+            if remaining <= 0:
+                return "unsure"
             try:
                 req = urllib.request.Request(url, headers=dict(hdrs, Accept="*/*"))
-                with _opener.open(req, timeout=timeout) as r:
-                    r.read(512)
+                with _opener.open(req, timeout=min(timeout, remaining)) as r:
+                    body = r.read(512).removeprefix(b"\xef\xbb\xbf").lstrip()
+                    if not body or body.lower().startswith((b"<!doctype html", b"<html")):
+                        return "unsure"
+                    if p.path.lower().endswith(".m3u8") and not body.startswith(b"#EXTM3U"):
+                        return "unsure"
                     return "alive" if r.status < 400 else f"dead:{r.status}"
             except urllib.error.HTTPError as e:
+                e.close()
                 if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
-                    url = urllib.parse.urljoin(url, e.headers["Location"])
+                    try:
+                        url = urllib.parse.urljoin(url, e.headers["Location"])
+                    except ValueError:
+                        return "unsure"
                     continue
                 if e.code in (401, 403, 451):
                     return "alive"
@@ -388,21 +410,28 @@ def check_all(jobs, log=lambda *x: print(*x, flush=True)):
     def interleave(urls):  # round-robin by host so per-host limits don't idle workers
         by = {}
         for u in sorted(urls):
-            by.setdefault(urllib.parse.urlsplit(u).hostname or "", []).append(u)
-        out, lists = [], list(by.values())
-        i = 0
+            try:
+                host = urllib.parse.urlsplit(u).hostname
+            except ValueError:
+                host = None
+            by.setdefault(host, deque()).append(u)
+        out, lists = [], deque(by.values())
         while lists:
-            lists = [l for l in lists if l]
-            for l in lists:
-                out.append(l.pop(0))
+            queue = lists.popleft()
+            out.append(queue.popleft())
+            if queue:
+                lists.append(queue)
         return out
 
-    t0 = time.time()
+    t0 = time.monotonic()
     _deadline[0] = t0 + TIME_BUDGET
     res = {}
     todo = interleave(jobs)
     for rnd, (wait, tmo) in enumerate(((0, TIMEOUT),) + RETRIES):
         if not todo:
+            break
+        if time.monotonic() + wait >= _deadline[0]:
+            res.update(dict.fromkeys(todo, "unsure"))
             break
         time.sleep(wait)
         with ThreadPoolExecutor(WORKERS) as ex:
@@ -410,7 +439,7 @@ def check_all(jobs, log=lambda *x: print(*x, flush=True)):
                 res[url] = st
         todo = interleave([u for u in todo if res[u].startswith("dead")])
         log(f"link check round {rnd + 1}: {len(res) - len(todo)}/{len(res)} ok/unsure, "
-            f"{len(todo)} failing, {time.time() - t0:.0f}s")
+            f"{len(todo)} failing, {time.monotonic() - t0:.0f}s")
     return res
 
 
@@ -425,7 +454,14 @@ def merge(cfg, C, B, U, drop_removed):
             manual[ci] = None
         elif sig(c) != sig(B[cb[ci]]):
             b = B[cb[ci]]
-            manual[ci] = {f for f in FIELDS + ("dur", "_noall") if c.get(f) != b.get(f)}
+            fields = {f for f in FIELDS + ("dur", "_noall") if c.get(f) != b.get(f)}
+            # Single-category output omits the main group and secondary categories.
+            # Hidden records may still have the full representation.
+            if cfg.get("single") and c.get("_noall"):
+                fields.discard("_noall")
+                if c["groups"] == b["groups"][:1]:
+                    fields.discard("groups")
+            manual[ci] = fields
     used_b = set(cb.values())
     deleted = [B[j] for j in range(len(B)) if j not in used_b]
     cu = match(C, U)
@@ -452,12 +488,16 @@ def merge(cfg, C, B, U, drop_removed):
             if m:
                 st["kept_manual"] += 1
                 ch["manual"].append({"channel": label(c), "fields": sorted(m)})
-            if sig(new) == sig(c):
+            # Compare against the same representation that was read from disk.
+            shown = new
+            if cfg.get("single") and c.get("_noall"):
+                shown = dict(new, groups=new["groups"][:1], _noall=True)
+            if sig(shown) == sig(c):
                 st["unchanged"] += 1
             else:
                 st["updated"] += 1
                 ch["updated"].append({"channel": label(c), "changes":
-                                      {f: [str(c.get(f)), str(new.get(f))] for f in FIELDS if c.get(f) != new.get(f)}})
+                                      {f: [str(c.get(f)), str(shown.get(f))] for f in FIELDS + ("dur",) if c.get(f) != shown.get(f)}})
             recs.append(dict(pub=new, base=u, upstream=True, deleted=False))
             placed[ci] = len(recs) - 1
         elif ui in dmatch:
@@ -468,9 +508,10 @@ def merge(cfg, C, B, U, drop_removed):
             st["added"] += 1
             ch["added"].append(label(u))
             recs.append(dict(pub=dict(u), base=u, upstream=True, deleted=False))
-    by_anchor = {}
+    by_anchor, anchor = {}, -1
     for ci, c in enumerate(C):
         if ci in cu:
+            anchor = placed[ci]
             continue
         if manual.get(ci, 0) is None:
             st["kept_manual"] += 1
@@ -482,7 +523,6 @@ def merge(cfg, C, B, U, drop_removed):
             if drop_removed:
                 continue
             base = B[cb[ci]]
-        anchor = next((placed[k] for k in range(ci - 1, -1, -1) if k in placed), -1)
         by_anchor.setdefault(anchor, []).append(dict(pub=c, base=base, upstream=False, deleted=False))
     out = list(by_anchor.get(-1, []))
     for i, r in enumerate(recs):
@@ -495,6 +535,24 @@ def write(path, text):
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as f:
         f.write(text)
+
+
+def update_health(status, fails, dates, today, full_run):
+    yesterday = (today - dt.timedelta(days=1)).isoformat()
+    date = today.isoformat()
+    for url, result in status.items():
+        if result == "alive":
+            fails.pop(url, None)
+            dates.pop(url, None)
+        elif result.startswith("dead") and dates.get(url) != date:
+            # Undated legacy counts are carried forward on the first run.
+            previous = fails.get(url, 0) if dates.get(url) in (None, yesterday) else 0
+            fails[url] = previous + 1
+            dates[url] = date
+    if full_run:
+        for url in fails.keys() - status.keys():
+            fails.pop(url)
+            dates.pop(url, None)
 
 
 def main():
@@ -512,7 +570,9 @@ def main():
     ap.add_argument("--logos-only", action="store_true",
                     help="apply logo-overrides.json to the repo lists + state in place, nothing else")
     a = ap.parse_args()
-    t_start = time.time()
+    if a.pure and a.in_place:
+        ap.error("--pure requires a separate output directory to protect state")
+    t_start = time.monotonic()
     ov = load_logo_overrides()
 
     if a.logos_only:
@@ -540,14 +600,20 @@ def main():
     names = a.only or list(TARGETS)
 
     hp = os.path.join(a.state, "health.json")
-    fails = json.load(open(hp)).get("fails", {}) if os.path.exists(hp) else {}
+    health = json.loads(read(hp)) if os.path.exists(hp) else {}
+    fails = health.get("fails", {})
+    dates = health.get("last_failed", {})
+    today = dt.datetime.now(ZoneInfo("Europe/Copenhagen")).date()
 
     lists = {}
     up_cache = {}
 
     def up(src):
         if src not in up_cache:
-            up_cache[src] = load_upstream(src, a.upstream_dir)
+            text = load_upstream(src, a.upstream_dir).removeprefix("\ufeff")
+            if not text.startswith("#EXTM3U") or "\n#EXTINF:" not in text:
+                raise ValueError(f"Empty or invalid playlist: {src}")
+            up_cache[src] = text
         return up_cache[src]
 
     for n in names:
@@ -572,6 +638,7 @@ def main():
         bp, hdp = os.path.join(a.state, n + ".base"), os.path.join(a.state, n + ".hidden")
         B = fix_logos(units_from_target(read(bp), cats, main_g)[1], ov) if os.path.exists(bp) else list(C)
         H = fix_logos(units_from_target(read(hdp), cats, main_g)[1], ov) if os.path.exists(hdp) else []
+        L["hidden_urls"] = {u["url"] for u in H}
         if seed_dir and os.path.exists(os.path.join(seed_dir, n)):
             S = fix_logos(units_from_target(read(os.path.join(seed_dir, n)), cats, main_g)[1], ov)
             H += S
@@ -590,17 +657,11 @@ def main():
         jobs = {}
         for L in lists.values():
             for r in L["recs"]:
-                if r["pub"] is not None:
-                    jobs.setdefault(r["pub"]["url"], headers_for(r["pub"]))
+                if r["pub"] is not None and r["pub"]["url"] not in jobs:
+                    jobs[r["pub"]["url"]] = headers_for(r["pub"])
         print(f"checking {len(jobs)} unique stream URLs", flush=True)
         status = check_all(jobs)
-        for url, s in status.items():
-            if s == "alive":
-                fails.pop(url, None)
-            elif s.startswith("dead"):
-                fails[url] = fails.get(url, 0) + 1
-        live = set(status)
-        fails = {u: k for u, k in fails.items() if u in live}  # forget URLs no longer in any list
+        update_health(status, fails, dates, today, set(names) == set(TARGETS))
 
     report = {}
     for n, L in lists.items():
@@ -609,12 +670,16 @@ def main():
         pub, hidden, base = [], [], []
         st, ch = L["st"], L["ch"]
         ch["left_out_dead"], ch["purged"] = [], []
+        hidden_urls = L.get("hidden_urls", set())
         for r in L["recs"]:
             p = r["pub"]
             if p is not None:
-                k = fails.get(p["url"], 0) if a.check_links else 0
-                if k >= HIDE_AFTER:
-                    if not r["upstream"] and k >= PURGE_AFTER:
+                url = p["url"]
+                k = fails.get(url, 0)
+                was_hidden = url in hidden_urls
+                if not a.pure and (k >= HIDE_AFTER or (was_hidden and status.get(url) != "alive")):
+                    if (not r["upstream"] and r["base"] is not None and k >= PURGE_AFTER
+                            and status.get(url, "").startswith("dead")):
                         ch["purged"].append(label(p))
                         continue
                     hidden.append(p)
@@ -651,13 +716,17 @@ def main():
     if a.in_place and not a.pure:
         os.makedirs(a.state, exist_ok=True)
         with open(hp, "w") as f:
-            json.dump({"hide_after": HIDE_AFTER, "fails": dict(sorted(fails.items()))}, f, indent=0, sort_keys=False)
+            json.dump({"hide_after": HIDE_AFTER, "fails": dict(sorted(fails.items())),
+                       "last_failed": dict(sorted(dates.items()))}, f, indent=0, sort_keys=False)
             f.write("\n")
         if seed_dir and os.path.isdir(seed_dir) and not os.listdir(seed_dir):
             os.rmdir(seed_dir)
-    report["_run"] = {"seconds": round(time.time() - t_start), "urls_checked": len(status),
+    report["_run"] = {"seconds": round(time.monotonic() - t_start), "urls_checked": len(status),
                       "status_counts": {k: v for k, v in sorted(
-                          __import__("collections").Counter(s.split(":")[0] for s in status.values()).items())}}
+                          Counter(s.split(":")[0] for s in status.values()).items())}}
+    report["_run"]["failure_reasons"] = dict(Counter(
+        result.partition(":")[2] for result in status.values() if result.startswith("dead:")
+    ))
     os.makedirs(os.path.dirname(report_path) or ".", exist_ok=True)
     with open(report_path, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1, sort_keys=True)
