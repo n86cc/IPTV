@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.iptv-sync/out/
+/guide.xml.gz
+/guide.xml.gz.tmp
+/guide-report.json
