@@ -1,36 +1,36 @@
 {
  "_run": {
   "failure_reasons": {
-   "400": 47,
-   "404": 665,
+   "400": 39,
+   "404": 716,
    "406": 1,
-   "408": 11,
+   "408": 10,
    "410": 3,
    "421": 2,
    "424": 2,
-   "441": 10,
+   "441": 8,
    "500": 12,
-   "502": 56,
+   "502": 57,
    "503": 42,
    "504": 5,
    "521": 1,
-   "523": 1,
-   "530": 2,
+   "523": 2,
+   "530": 1,
    "567": 5,
    "ConnectionResetError": 2,
-   "RemoteDisconnected": 10,
-   "TimeoutError": 31,
-   "URLError": 1024,
+   "RemoteDisconnected": 11,
+   "TimeoutError": 39,
+   "URLError": 984,
    "UnicodeEncodeError": 3,
    "too_many_redirects": 1
   },
-  "seconds": 499,
+  "seconds": 503,
   "status_counts": {
-   "alive": 10382,
-   "dead": 1936,
-   "unsure": 109
+   "alive": 10362,
+   "dead": 1946,
+   "unsure": 97
   },
-  "urls_checked": 12427
+  "urls_checked": 12405
  },
  "iptv-org-dansk-all.m3u": {
   "changes": {
@@ -82,7 +82,6 @@
     "MTV Teen Mom (Sweden) DK (720p) [MTVTeenMom.se@DK] https://jmp2.uk/plu-61c092157e1b8b0007372a35.m3u8",
     "NCIS (Sweden) [NCIS.se@DK] https://jmp2.uk/plu-6319ec31c62c3f00075c90b1.m3u8",
     "NCIS: Los Angeles (Sweden) [NCISLosAngeles.se@DK] https://jmp2.uk/plu-66fbf4d3d7de140008d41f5b.m3u8",
-    "Nicktoons Scandinavia (1080p) [NicktoonsScandinavia.nl@SD] http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8",
     "Numbers (Sweden) [Numbers.se@DK] https://jmp2.uk/plu-62bebb3a67307900077a7f9d.m3u8",
     "Pimp My Ride DK [PimpMyRide.se@DK] https://jmp2.uk/plu-61c091343bf4940007803e03.m3u8",
     "Pluto TV Action (Sweden) DK [PlutoTVAction.se@DK] https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8",
@@ -114,7 +113,17 @@
     "Kanal 4 [Kanal4.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686",
     "Kanal 5 (Denmark) [Kanal5.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852"
    ],
-   "updated": [],
+   "updated": [
+    {
+     "changes": {
+      "name": [
+       "Nicktoons Scandinavia (1080p)",
+       "Nicktoons Scandinavia (576p)"
+      ]
+     },
+     "channel": "Nicktoons Scandinavia (1080p) [NicktoonsScandinavia.nl@SD] http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8"
+    }
+   ],
    "user_deleted": []
   },
   "header_cur": "#EXTM3U",
@@ -127,10 +136,10 @@
    "kept_manual": 1,
    "left_out_dead": 14,
    "purged": 0,
-   "removed_upstream": 52,
+   "removed_upstream": 51,
    "unchanged": 111,
-   "updated": 0,
-   "upstream": 111,
+   "updated": 1,
+   "upstream": 112,
    "urls_dead_tonight": 14,
    "user_deleted": 0
   }
@@ -138,66 +147,22 @@
  "iptv-org-index-all.m3u": {
   "changes": {
    "added": [
-    "11 TV [Geo-blocked] [11TV.af@SD] https://live-dangal2.akamaized.net/liveabr/playlist.m3u9",
-    "Al Kahera Wal Nas 2 (576p) [AlKaheraWalNas2.eg@SD] http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas_2/index.m3u8",
-    "Al Kahera Wal Nas (576p) [AlKaheraWalNas.eg@SD] http://edge02.cdn.omxx.net/live/ar/eg/xx/alkahera_wal_nas/index.m3u8",
-    "AMC Living [AMCLiving.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8",
-    "Arirang TV Korea (1080p) [ArirangTV.kr@Korea] https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8",
-    "BabyTV Netherlands [BabyTV.uk@Netherlands] http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8",
-    "BabyTV Spain (1080p) [BabyTV.uk@Spain] http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8",
-    "Balastan [Balastan.kg@SD] https://stream.utrk.kg/tv/balastan/playlist.m3u8",
-    "Be Mad (720p) [BeMad.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/be_mad_hd/index.m3u8",
-    "beIN Sports USA (1080p) [beINSportsUSA.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
-    "Cartoon Network Western Europe Sweden (720p) [CartoonNetworkWesternEurope.uk@Sweden] http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8",
-    "Cartoonito CEE Germany (576p) [CartoonitoCEE.uk@Germany] http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8",
-    "CBBC HD [Not 24/7] [CBBC.uk@HD] http://41.180.140.146:4202/bysid/6972",
-    "CBS Sports Network USA HD (1080p) [CBSSportsNetworkUSA.us@HD] http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8",
-    "CTi Entertainment [CTiEntertainment.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule",
-    "Digi Sport 2 HD (1080i) [DigiSport2.ro@HD] http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8",
-    "Disney Junior (Bulgaria) [DisneyJunior.bg@SD] http://edge02.cdn.omxx.net/live/bg/bg/disney/disney_junior/index.m3u8",
-    "EBC Movie [EBCMovie.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie",
-    "EBC Variety [EBCVariety.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro",
-    "Energy (Spain) (1080p) [Energy.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/energy/index.m3u8",
-    "FX (Canada) (720p) [FX.ca@SD] http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8",
-    "FX (Mexico) (1080p) [FX.mx@SD] http://edge02.cdn.omxx.net/live/en/us/unit/fxm/index.m3u8",
-    "GOD TV USA (720p) [GODTV.uk@USA] https://ott.god.tv/live/us/master.m3u8",
-    "HOY 76 [HOY76.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76",
-    "HOY 77 [HOY77.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77",
-    "HOY 78 [HOY78.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
-    "Lifetime (1080p) [Lifetime.us@East] http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8",
-    "Madaniyat [Madaniyat.kg@SD] https://stream.utrk.kg/tv/madanyat/playlist.m3u8",
-    "Medika TV [MedikaTV.ro@SD] https://hls02ns.antenaplay.ro/hls/medika-tv-sd/index.m3u8",
-    "MLB Network (1080p) [MLBNetwork.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
-    "NBC Sports Boston (1080p) [NBCSportsBoston.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
-    "NBC Sports California Plus (1080p) [Not 24/7] [NBCSportsCaliforniaPlus.us@HD] http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8",
-    "NFL RedZone (1080p) [Not 24/7] [NFLRedZone.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
-    "Nickelodeon (Poland) (404p) [Nickelodeon.pl@SD] http://edge02.cdn.omxx.net/live/pl/pl/nickelodeon/nickelodeon/index.m3u8",
-    "now Baogu Movies [nowBaoguMovies.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y",
-    "now Baogu Superstars [nowBaoguSuperstars.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y",
-    "now Chinese Drama Channel [nowChineseDramaChannel.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama",
-    "NS Shop+ (720p) [Geo-blocked] [NSShopPlus.kr@SD] https://shoppstream.nsmall.com/IPHONE/mobile.m3u8",
-    "Radio Bremen Fernsehen HD (360p) [Geo-blocked] [RadioBremenFernsehen.de@HD] https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master-360p-1200.m3u8",
-    "SAT.1 Gold HD (576p) [SAT1Gold.de@HD] https://s5.hopslan.com/SAT1GOLD0/index.m3u8",
-    "Somos [Somos.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/somos/index.m3u8",
-    "TeN (576p) [TeN.eg@SD] http://edge02.cdn.omxx.net/live/ar/eg/xx/ten/index.m3u8",
-    "Travel Channel (United States) (1080p) [TravelChannel.us@East] http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8",
-    "TV Jurmala (1080p) [Geo-blocked] [TVJurmala.lv@SD] http://air.star.lv/TV_Jurmala_multistream/index.m3u8",
-    "UniMas West (1080p) [Geo-blocked] [UniMas.us@West] https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null",
-    "UTRK [UTRK.kg@SD] https://stream.utrk.kg/tv/utrk2026/playlist.m3u8",
-    "Videoland Drama [VideolandDrama.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama",
-    "Videoland Max TV [VideolandMaxTV.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule",
-    "Videoland Movie [VideolandMovie.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie",
-    "Videoland Sports [VideolandSports.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
-    "VinTV [VinTV.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/enfamilia/index.m3u8",
-    "ViuTVsix [ViuTVsix.hk@SD] http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
-    "Warner TV (Spain) [WarnerTV.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/warner_tv/index.m3u8",
-    "XTRM (1080p) [XTRM.es@SD] http://edge02.cdn.omxx.net/live/es/es/unit/xtrm_hd/index.m3u8"
+    "13 Ulica (1080p) [13Ulica.pl@SD] http://edge02.cdn.omxx.net/live/pl/pl/unit/13_ulica_hd/index.m3u8",
+    "Bravo (United States) (720p) [Bravo.us@East] http://41.205.93.154/BRAVO/index.m3u8",
+    "Cartoon Network CEE France (720p) [CartoonNetworkCEE.uk@France] http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8",
+    "Cartoonito Western Europe Norway (720p) [CartoonitoWesternEurope.uk@Norway] http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8",
+    "Da Vinci (404p) [DaVinci.pl@SD] http://edge02.cdn.omxx.net/live/pl/pl/unit/da_vinci_learning/index.m3u8",
+    "Dublin Community Television (1080p) [Not 24/7] [DublinCommunityTelevision.ie@SD] https://cdn-cloudfront.eu-central-1.prod.ingest.aws-infra.dacast.com/live/47cfde4b-281f-95a7-09e3-f353130ce3f6/master.m3u8",
+    "JimJam Czechia [JimJam.hu@Czechia] http://88.212.15.50/live/test_jim_jam/playlist.m3u8",
+    "Mad TV (406p) [MadTV.gr@SD] http://edge02.cdn.omxx.net/live/gr/gr/unit/mad_hd/index.m3u8",
+    "The Indie Beat Television (720p) [TheIndieBeatTelevision.us@HD] https://tv.theindiebeat.fm/hls/stream.m3u8",
+    "Trace Christmas [TraceChristmas.fr@SD] https://channels.trace.plus/Traceprod/TRACE_CHRISTMAS/index.m3u8"
    ],
    "left_out_dead": [
     "1HD Music Television (1080p) [1HDMusicTelevision.ru@HD] http://176.118.197.101/1HD/index.m3u8 (25 nights, dead:404)",
     "2x2 (576p) [2x2.ru@SD] http://176.118.197.101/2x2/index.m3u8 (25 nights, dead:404)",
     "3ABN TV Uganda (720p) [Not 24/7] [3ABNTVUganda.ug@SD] https://3abn.bozztv.com/3abn/3abn_uganda_live/index.m3u8 (58 nights, dead:404)",
-    "3 Stones TV (240p) [Not 24/7] [3StonesTV.ke@SD] https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8 (58 nights, dead:URLError)",
+    "3 Stones TV (240p) [Not 24/7] [3StonesTV.ke@SD] https://goliveafrica.media:9998/live/64d21e682fd26/index.m3u8 (58 nights, dead:404)",
     "4Dmas Noticias TV (1080p) [Not 24/7] [4DmasNoticiasTV.py@SD] https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8 (10 nights, dead:404)",
     "4 Fun Dance [4FunDance.pl@SD] http://92.114.85.87:8018/play/a00k/index.m3u8 (11 nights, dead:URLError)",
     "5 Plus (720p) [5Plus.mm@SD] https://mmtvs.exliatycl.online/5plus/stream.m3u8 (13 nights, dead:404)",
@@ -219,7 +184,7 @@
     "20 Minutes TV (1080p) [20MinutesTV.fr@SD] https://live-20minutestv.digiteka.com/1961167769/index.m3u8 (13 nights, dead:URLError)",
     "31 Kanal [31Kanal.kz@SD] https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8 (3 nights, dead:URLError)",
     "100% Auto Moto TV (406p) [Not 24/7] [100AutoMotoTV.bg@SD] http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8 (58 nights, dead:URLError)",
-    "101tv Cadiz (720p) [Geo-blocked] [101tvCadiz.es@SD] https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8 (4 nights, dead:404)",
+    "101tv Cadiz (720p) [Geo-blocked] [101tvCadiz.es@SD] https://liveingesta318.cdnmedia.tv/101weblive/smil:CADIZ.smil/playlist.m3u8 (4 nights, dead:TimeoutError)",
     "312 Kino (406p) [312Kino.kg@SD] http://176.126.166.43:1935/live/312kino/playlist.m3u8 (31 nights, dead:URLError)",
     "312 TV (406p) [312TV.kg@SD] http://176.126.166.43:1935/live/312musik/playlist.m3u8 (31 nights, dead:URLError)",
     "365 days TV (576p) [365daysTV.ru@SD] http://31.148.48.15/365_dney/index.m3u8 (3 nights, dead:URLError)",
@@ -227,14 +192,14 @@
     ".sci-fi (576p) [scifi.ru@SD] http://31.148.48.15/SONY_SCI_FI/index.m3u8 (18 nights, dead:URLError)",
     "A2i Naija (720p) [Not 24/7] [A2iNaija.sn@SD] https://stream.sen-gt.com/A2iNaija/myStream/playlist.m3u8 (58 nights, dead:404)",
     "A12 TV [A12TV.ci@SD] https://video1.getstreamhosting.com:1936/8250/8250/manifest.m3u8 (58 nights, dead:404)",
-    "A-Plus TV (576p) [APlusTV.pk@SD] http://115.42.65.142:9981/stream/channelid/113328724 (58 nights, dead:400)",
+    "A-Plus TV (576p) [APlusTV.pk@SD] http://115.42.65.142:9981/stream/channelid/113328724 (58 nights, dead:URLError)",
     "Aaj Entertainment (1080p) [AajEntertainment.pk@SD] https://ml-pull-dvc-myco.io:2096/AAJ_ENTERTAINMENT/index.m3u8 (58 nights, dead:URLError)",
-    "Aaj News (576p) [AajNews.pk@SD] http://115.42.65.142:9981/stream/channelid/750987367 (58 nights, dead:400)",
+    "Aaj News (576p) [AajNews.pk@SD] http://115.42.65.142:9981/stream/channelid/750987367 (58 nights, dead:URLError)",
     "Aaj Tak (720p) [AajTak.in@SD] https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-791258/master.m3u8 (11 nights, dead:404)",
-    "Abb Takk (576p) [AbbTakk.pk@SD] http://115.42.65.142:9981/stream/channelid/852828604 (58 nights, dead:400)",
+    "Abb Takk (576p) [AbbTakk.pk@SD] http://115.42.65.142:9981/stream/channelid/852828604 (58 nights, dead:URLError)",
     "ABC WBBJ-TV (432p) [ABC.us@WBBJTV] https://dai.google.com/linear/hls/event/HZ3JdLVcQ463l3b1BLXmmQ/master.m3u8 (9 nights, dead:404)",
     "AbejalesTV (720p) [AbejalesTV.ve@HD] https://183.giatvcdn.com/giatv/giatv-AbejalesTV/AbejalesTV/playlist.m3u8 (2 nights, dead:404)",
-    "ABN News (1080p) [ABNNews.pk@SD] http://115.42.65.142:9981/stream/channelid/966869781 (58 nights, dead:400)",
+    "ABN News (1080p) [ABNNews.pk@SD] http://115.42.65.142:9981/stream/channelid/966869781 (58 nights, dead:URLError)",
     "AC TV (480p) [Not 24/7] [ACTV.tg@SD] https://ssh101stream.ssh101.com/akamaissh101/ssh101/actvstream/playlist.m3u8 (58 nights, dead:URLError)",
     "Active Family HD (1080i) [ActiveFamily.pl@HD] http://92.114.85.87:8010/play/a00p/index.m3u8 (11 nights, dead:URLError)",
     "ACW UG TV (480p) [ACWUGTV.ug@SD] https://live.acwugtv.com/hls/stream.m3u8 (12 nights, dead:URLError)",
@@ -253,7 +218,7 @@
     "AgroBrasil TV (720p) [Not 24/7] [AgroBrasilTV.br@SD] http://45.162.230.234:1935/agrobrasiltv/agrobrasiltv/playlist.m3u8 (58 nights, dead:URLError)",
     "AgroMais (720p) [AgroMais.br@SD] http://45.177.114.115/agromais/index.m3u8 (44 nights, dead:URLError)",
     "Ahasa TV (1080p) [AhasaTV.lk@SD] https://ahasatv.lk/live-stream/rewind-3600.m3u8 (56 nights, dead:404)",
-    "AJ Net News (576p) [AJNetNews.in@SD] http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8 (4 nights, dead:URLError)",
+    "AJ Net News (576p) [AJNetNews.in@SD] http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8 (4 nights, dead:404)",
     "Al Janoub TV [AlJanoubTV.iq@SD] https://live.alissahost.net/hls/test.m3u8 (26 nights, dead:404)",
     "Al Maghribia (1080p) [AlMaghribia.ma@SD] http://185.9.2.18/chid_205/index.m3u8 (24 nights, dead:404)",
     "Al Masriyah (1080p) [AlMasriyah.eg@SD] http://185.9.2.18/chid_247/index.m3u8 (25 nights, dead:404)",
@@ -295,7 +260,7 @@
     "Antenne Vorarlberg (720p) [Not 24/7] [AntenneVorarlberg.at@SD] https://5857db5306b83.streamlock.net/antennevorarlberg-live/_definst_/mp4:livestream/playlist.m3u8 (58 nights, dead:URLError)",
     "ANTV (Venezuela) (720p) [ANTV.ve@SD] http://181.78.8.199:8000/play/a0fo/index.m3u8 (40 nights, dead:404)",
     "AP TV (720p) [APTV.gh@SD] https://59nyqg8elwap-hls-live.5centscdn.com/APTV/85c20905211659d143febd7c32592ee0.sdp/playlist.m3u8 (8 nights, dead:404)",
-    "Apna Channel (576p) [ApnaChannel.pk@SD] http://115.42.65.142:9981/stream/channelid/1273966657 (58 nights, dead:400)",
+    "Apna Channel (576p) [ApnaChannel.pk@SD] http://115.42.65.142:9981/stream/channelid/1273966657 (58 nights, dead:URLError)",
     "Arabica TV (720p) [ArabicaTV.lb@SD] http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8 (3 nights, dead:500)",
     "Arena Sport 1 [ArenaSport1.sk@SD] http://88.212.15.50/live/test_arenasport/playlist.m3u8 (13 nights, dead:503)",
     "Arena Sport 2 [ArenaSport2.sk@SD] http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8 (20 nights, dead:503)",
@@ -320,7 +285,7 @@
     "ATV (Austria) HD (1080p) [ATV.at@HD] http://212.186.45.34:9981/stream/channelid/692531719?profile=pass (58 nights, dead:URLError)",
     "ATV (Guinea) (400p) [Not 24/7] [ATV.gn@SD] https://guineetvdirect.online:3320/live/atvguineelive.m3u8 (58 nights, dead:URLError)",
     "ATV (Hungary) (160p) [ATV.hu@SD] https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8 (58 nights, dead:URLError)",
-    "ATV (Pakistan) (1080p) [ATV.pk@SD] http://115.42.65.142:9981/stream/channelid/299762256 (58 nights, dead:400)",
+    "ATV (Pakistan) (1080p) [ATV.pk@SD] http://115.42.65.142:9981/stream/channelid/299762256 (58 nights, dead:URLError)",
     "ATV Spirit (360p) [ATVSpirit.hu@SD] https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8 (58 nights, dead:URLError)",
     "Audaz TV (432p) [Not 24/7] [AudazTV.ve@SD] https://cloud2.streaminglivehd.com:1936/8264/8264/playlist.m3u8 (15 nights, dead:404)",
     "aurLife HD (614p) [aurLifeHD.pk@SD] http://124.109.47.101/hls/stream1.m3u8 (18 nights, dead:URLError)",
@@ -328,8 +293,7 @@
     "Auto Plus (576p) [AutoPlus.ru@SD] http://31.148.48.15/Avto_Plus/index.m3u8 (16 nights, dead:URLError)",
     "Aviation TV (480p) [AviationTV.ke@SD] http://streamer02.nbo1.angani.co:1935/aviationtv/myStream/playlist.m3u8 (58 nights, dead:URLError)",
     "Aviva TV (288p) [Not 24/7] [AvivaTV.hn@SD] https://video.misistemareseller.com/atvhonduras/atvhonduras/playlist.m3u8 (58 nights, dead:404)",
-    "AVT Khyber (1080p) [AVTKhyber.pk@SD] http://115.42.65.142:9981/stream/channelid/1380586642 (58 nights, dead:400)",
-    "Avtoradio Ukraine [AvtoradioUkraine.ua@SD] http://138.201.201.47//playlist.php?id=avtoradio_fm (4 nights, dead:500)",
+    "AVT Khyber (1080p) [AVTKhyber.pk@SD] http://115.42.65.142:9981/stream/channelid/1380586642 (58 nights, dead:URLError)",
     "Awapa Sports TV (1080p) [Not 24/7] [AwapaSportsTV.sv@SD] https://mgv-awapa.akamaized.net/hls/live/2104282/MGV_CHANNEL15/master.m3u8 (58 nights, dead:400)",
     "AXN (Portugal) (1080p) [AXN.pt@SD] http://188.115.15.121:8000/play/a02z (58 nights, dead:URLError)",
     "AXN Asia Indonesia (720p) [AXNAsia.sg@Indonesia] http://103.165.207.108:8000/play/a00n/index.m3u8 (24 nights, dead:URLError)",
@@ -392,7 +356,7 @@
     "BS Film (576p) [BSFilm.pk@SD] https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8 (46 nights, dead:URLError)",
     "BSTV (Hong Kong) (576p) [BSTV.hk@SD] http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8 (58 nights, dead:URLError)",
     "BSTV (Pakistan) (576p) [BSTV.pk@SD] https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8 (46 nights, dead:URLError)",
-    "BTL TV (Kenya) (720p) [Not 24/7] [BTLTV.ke@SD] https://goliveafrica.media:9998/live/638da5440743c/index.m3u8 (58 nights, dead:URLError)",
+    "BTL TV (Kenya) (720p) [Not 24/7] [BTLTV.ke@SD] https://goliveafrica.media:9998/live/638da5440743c/index.m3u8 (58 nights, dead:404)",
     "BTM TV (480p) [Not 24/7] [BTMTV.ug@SD] https://btmug.zerocdn.org/hls/stream.m3u8 (58 nights, dead:URLError)",
     "BTV News (1080p) [BTVNews.kh@SD] https://live.krongkhmernews.com.kh/livebayontv/btvhd.stream/playlist.m3u8 (8 nights, dead:URLError)",
     "BTV Panama (720p) [Not 24/7] [BTVPanama.pa@SD] https://stream.oursnetworktv.com/latin/btvpanama/playlist.m3u8 (58 nights, dead:404)",
@@ -450,7 +414,7 @@
     "Canal Macau (720p) [Not 24/7] [CanalMacau.mo@SD] https://live3.tdm.com.mo/ch2/ch2.live/playlist.m3u8 (58 nights, dead:URLError)",
     "Canal Peniel (720p) [Not 24/7] [CanalPeniel.gt@SD] https://cdn.streamhispanatv.net:3840/live/penielfamlive.m3u8 (58 nights, dead:URLError)",
     "Canal PyC (720p) [CanalPyC.co@SD] https://live20.bozztv.com/akamaissh101/ssh101/pyctelevision/playlist.m3u8 (46 nights, dead:URLError)",
-    "Canal Reus TV (720p) [CanalReusTV.es@SD] https://liveingesta318.cdnmedia.tv/canalreustvlive/smil:live.smil/playlist.m3u8 (4 nights, dead:404)",
+    "Canal Reus TV (720p) [CanalReusTV.es@SD] https://liveingesta318.cdnmedia.tv/canalreustvlive/smil:live.smil/playlist.m3u8 (4 nights, dead:TimeoutError)",
     "Canal Ricos (480p) [CanalRicos.br@SD] https://5d82644094cc0.streamlock.net/ricostv/ricostv/playlist.m3u8 (58 nights, dead:URLError)",
     "Canal Telesantiago (1080p) [CanalTelesantiago.co@SD] https://stream.canaltelesantiago.com:8000/play/TELESANTIAGO/index.m3u8 (11 nights, dead:URLError)",
     "Canal TRO (1080p) [CanalTRO.co@SD] http://138.94.3.106:8000/play/a07i/index.m3u8 (39 nights, dead:URLError)",
@@ -479,10 +443,8 @@
     "Carinosa TV (720p) [Not 24/7] [CarinosaTV.gt@SD] https://cdn.streamhispanatv.net:3110/live/carinosatvlive.m3u8 (58 nights, dead:URLError)",
     "Caritas TV (1080p) [CaritasTV.py@SD] https://rds3.desdeparaguay.net/caritastv/caritastv/playlist.m3u8 (7 nights, dead:404)",
     "Cartago Medios TV (720p) [Not 24/7] [CartagoMediosTV.cr@SD] https://acceso.mediosdecostarica.com:3511/stream/play.m3u8 (58 nights, dead:URLError)",
-    "Cartoon Network CEE [CartoonNetworkCEE.uk@Hungary] http://193.33.39.108:9007/play/a00l (12 nights, dead:URLError)",
-    "Cartoon Network (Japan) HD [CartoonNetwork.jp@HD] http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun (11 nights, dead:URLError)",
     "Cartoon Network Asia Thailand [CartoonNetworkAsia.sg@Thailand] http://103.148.210.190:8000/play/a14r (28 nights, dead:URLError)",
-    "Cartoon Network CEE Poland [CartoonNetworkCEE.uk@Poland] http://92.114.85.87:8007/play/a009 (11 nights, dead:URLError)",
+    "Cartoon Network (Japan) HD [CartoonNetwork.jp@HD] http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun (11 nights, dead:URLError)",
     "Cartoon Network Latin America North Atlantic (1080p) [CartoonNetworkLatinAmerica.us@NorthAtlantic] http://45.173.12.70:8000/play/a0fj (22 nights, dead:URLError)",
     "Cartoonito CEE [CartoonitoCEE.uk@SD] http://193.33.39.108:9019/play/a00t (12 nights, dead:URLError)",
     "Cartoonito CEE Poland (1080p) [CartoonitoCEE.uk@Poland] http://92.114.85.87:8007/play/a008 (11 nights, dead:URLError)",
@@ -525,10 +487,10 @@
     "City Eden KinoSemya [Not 24/7] [CityEdenKinoSemya.ru@HD] https://v2.catcast.tv/content/38128/index.m3u8 (58 nights, dead:503)",
     "Ciudad Magica (720p) [CiudadMagica.ar@SD] https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8 (46 nights, dead:URLError)",
     "Clan Internacional (1080p) [ClanInternacional.es@SD] http://168.228.44.241:9999/play/a04j/index.m3u8 (58 nights, dead:URLError)",
-    "Clergy TV (720p) [Not 24/7] [ClergyTV.ke@SD] https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8 (58 nights, dead:URLError)",
+    "Clergy TV (720p) [Not 24/7] [ClergyTV.ke@SD] https://goliveafrica.media:9998/live/650452cf2ddb2/index.m3u8 (58 nights, dead:404)",
     "cLoveworld TV (480p) [cLoveworldTV.ng@SD] https://live-hls-5rxy.livepush.io/live_cdn/em_LJ5aZjqp0LdiQ/index.m3u8 (58 nights, dead:400)",
     "Clubland TV (576i) [ClublandTV.uk@SD] http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001 (11 nights, dead:503)",
-    "CMTv Kenya (576p) [Not 24/7] [CMTvKenya.ke@SD] https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8 (58 nights, dead:URLError)",
+    "CMTv Kenya (576p) [Not 24/7] [CMTvKenya.ke@SD] https://goliveafrica.media:9998/live/64ede813cfe1a/index.m3u8 (58 nights, dead:404)",
     "CNA International (1080p) [CNAInternational.sg@SD] https://freem3u.xyz/api/live/play.m3u8?vid=112 (4 nights, dead:502)",
     "CNBC Asia HD (1080p) [CNBCAsia.sg@HD] https://freem3u.xyz/api/live/play.m3u8?vid=9855 (4 nights, dead:502)",
     "CNBC Indonesia [CNBCIndonesia.id@SD] https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8 (4 nights, dead:URLError)",
@@ -560,7 +522,7 @@
     "CTV8 HD [CTV8HD.kh@SD] https://ip.pdtvhd.com/Khmer/streams/CTV8HD.m3u8 (23 nights, dead:404)",
     "CTV 9 (1080p) [CTV9.kh@SD] http://43.252.18.195:5080/live/streams/ctv9_hd_playlist.m3u8 (2 nights, dead:URLError)",
     "CTV (Canada) CFTO-DT (720p) [CTV.ca@CFTODT] http://stream.cammonitorplus.net/1712/index.m3u8 (58 nights, dead:URLError)",
-    "Cugat TV (1080p) [CugatTV.es@SD] https://liveingesta318.cdnmedia.tv/cugatcatlive/smil:rtmp01.smil/playlist.m3u8 (4 nights, dead:404)",
+    "Cugat TV (1080p) [CugatTV.es@SD] https://liveingesta318.cdnmedia.tv/cugatcatlive/smil:rtmp01.smil/playlist.m3u8 (4 nights, dead:TimeoutError)",
     "Curiquingue TV (1080p) [CuriquingueTV.ec@SD] https://live.teve.pro/live/oscar-martinez/index.m3u8 (15 nights, dead:500)",
     "CVA TV (480p) [Not 24/7] [CVATV.hn@SD] http://190.124.161.21:8086/cvatv/live.m3u8 (58 nights, dead:URLError)",
     "D3 TV (720p) [D3TV.ml@SD] https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8 (48 nights, dead:URLError)",
@@ -604,13 +566,13 @@
     "Doctor (1080p) [Doctor.ru@SD] http://31.148.48.15/Doktor/index.m3u8 (58 nights, dead:URLError)",
     "DocuBox Russia [DocuBox.nl@Russia] http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8 (58 nights, dead:URLError)",
     "Documentary Humanities Channel (1080p) [DocumentaryHumanitiesChannel.cn@SD] http://39.135.138.59:18890/PLTV/88888910/224/3221225655/index.m3u8 (58 nights, dead:URLError)",
-    "Dodoma TV (360p) [Not 24/7] [DodomaTV.tz@SD] https://goliveafrica.media:9998/live/625965017ed69/index.m3u8 (10 nights, dead:URLError)",
+    "Dodoma TV (360p) [Not 24/7] [DodomaTV.tz@SD] https://goliveafrica.media:9998/live/625965017ed69/index.m3u8 (10 nights, dead:404)",
     "Dom kino (576p) [Domkino.ru@SD] http://88.212.15.50/live/test_dom_kino/playlist.m3u8 (16 nights, dead:503)",
     "Dom kino Premium (1080p) [DomkinoPremium.ru@SD] http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8 (58 nights, dead:URLError)",
     "Donbass Online (1080p) [Not 24/7] [DonbassOnline.ua@SD] http://176.110.1.30:1935/live/donbasonline/playlist.m3u8 (58 nights, dead:URLError)",
     "Dong Nai TV 1 (1080p) [DongNaiTV1.vn@SD] https://freem3u.xyz/api/live/play.m3u8?vid=53 (4 nights, dead:502)",
     "Dong Nai TV 2 (1080p) [DongNaiTV2.vn@SD] https://freem3u.xyz/api/live/play.m3u8?vid=255 (4 nights, dead:502)",
-    "Donna TV (480p) [DonnaTV.it@SD] https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8 (58 nights, dead:URLError)",
+    "Donna TV (480p) [DonnaTV.it@SD] https://streaming.softwarecreation.it/DonnaTv/DonnaTv/playlist.m3u8 (58 nights, dead:404)",
     "Dounia TV [DouniaTV.ne@SD] https://live20.bozztv.com/dvrfl06/astv/astv-douniatv/index.m3u8 (46 nights, dead:URLError)",
     "DRTV International [DRTVInternational.cg@SD] https://vps122407.serveur-vps.net/hls/drtv.m3u8 (11 nights, dead:URLError)",
     "DSports (1080p) [DSports.us@Panregional] http://38.187.7.252:8000/play/a03d/index.m3u8 (58 nights, dead:URLError)",
@@ -630,7 +592,7 @@
     "EBC Foreign Movie [EBCForeignMovie.tw@SD] http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv (54 nights, dead:URLError)",
     "EBC News (1080p) [Not 24/7] [EBCNews.tw@SD] http://seb.sason.top/sc/dsxw_fhd.m3u8 (58 nights, dead:URLError)",
     "EBN Television WIDP (1080p) [EBNTelevision.pr@WIDP] https://627bb251f23c7.streamlock.net:444/EBNTELEVISION/EBNTELEVISION/playlist.m3u8 (30 nights, dead:404)",
-    "EBN TV (720p) [Not 24/7] [EBNTV.ke@SD] https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8 (58 nights, dead:URLError)",
+    "EBN TV (720p) [Not 24/7] [EBNTV.ke@SD] https://goliveafrica.media:9998/live/65d8475d1e6cb/index.m3u8 (58 nights, dead:404)",
     "ECO Television (720p) [ECOTelevision.pe@SD] https://live-evg11.tv360.bitel.com.pe/bitel/ecotv/playlist.m3u8 (58 nights, dead:404)",
     "Egyker TV (1080p) [EgykerTV.hu@SD] https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8 (58 nights, dead:URLError)",
     "Ekhon TV (1080p) [EkhonTV.bd@SD] https://tplay.live/out/bangladesh/ekhontv.index.m3u8 (58 nights, dead:RemoteDisconnected)",
@@ -643,7 +605,7 @@
     "El-Heddaf TV (1080p) [ElHeddafTV.dz@SD] https://live.elheddaftv.com:8081/elheddaftv/index.m3u8 (58 nights, dead:URLError)",
     "El-Roi TV (720p) [ElRoiTV.gt@SD] https://cdn.streamhispanatv.net:3648/live/elroitvlive.m3u8 (58 nights, dead:URLError)",
     "Elemental Channel (1080p) [ElementalChannel.br@SD] https://5d82644094cc0.streamlock.net/8116/8116/playlist.m3u8 (58 nights, dead:URLError)",
-    "Elevate TV (720p) [Not 24/7] [ElevateTV.ke@SD] https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8 (58 nights, dead:URLError)",
+    "Elevate TV (720p) [Not 24/7] [ElevateTV.ke@SD] https://goliveafrica.media:9998/live/64a98a7eac12a/index.m3u8 (58 nights, dead:404)",
     "Eleven Sports 1 [ElevenSports1.pl@SD] http://92.114.85.87:8002/play/a00e/index.m3u8 (11 nights, dead:URLError)",
     "Eleven Sports 2 (1080p) [ElevenSports2.pl@SD] http://92.114.85.87:8002/play/a00f/index.m3u8 (11 nights, dead:URLError)",
     "Eleven Sports 3 (1080p) [ElevenSports3.pl@SD] http://92.114.85.87:8002/play/a00g/index.m3u8 (11 nights, dead:URLError)",
@@ -651,7 +613,6 @@
     "Elim TV (720p) [ElimTV.sv@SD] https://stream.soporteccrtv.xyz/live/elimtv/main_stream.m3u8 (58 nights, dead:530)",
     "ElTR (480p) [Not 24/7] [ElTR.kg@SD] http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8 (58 nights, dead:URLError)",
     "Elwatania TV (1080i) [ElwataniaTV.dz@SD] https://livesstream.work.gd:5443/WebRTCApp/streams/stream.m3u8 (29 nights, dead:URLError)",
-    "EmanTv (1080p) [EmanTv.iq@HD] https://avr.host247.net/live/emantv/playlist.m3u8 (2 nights, dead:404)",
     "English Class (1080p) [EnglishClass.ru@SD] http://31.148.48.15/English_club_TV_HD/index.m3u8 (58 nights, dead:URLError)",
     "Enlace Juvenil (720p) [EnlaceJuvenil.cr@SD] https://livecdnusa.enlace.plus/ejtv/smil:ejtv-hd.smil/playlist.m3u8 (30 nights, dead:503)",
     "Enlace Television (1080p) [EnlaceTelevision.co@SD] http://181.78.12.119:16123/play/ch33/index.m3u8 (4 nights, dead:URLError)",
@@ -720,8 +681,7 @@
     "Folk TV (1080p) [Not 24/7] [FolkTV.mk@SD] https://stream.nasatv.com.mk/folktv/hls/folktv_live.m3u8 (11 nights, dead:404)",
     "Fora Tedio TV (720p) [ForaTedioTV.br@SD] https://stmv2.srvif.com/foratedio/foratedio/playlist.m3u8 (54 nights, dead:404)",
     "Foursquare TV (360p) [Not 24/7] [FoursquareTV.ng@SD] https://webstreaming-3.viewmedia.tv/web_033/Stream/playlist.m3u8 (58 nights, dead:URLError)",
-    "Fox (Poland) (576i) [Fox.pl@SD] http://92.114.85.87:8015/play/a00a/index.m3u8 (11 nights, dead:URLError)",
-    "Fox West (720p) [Fox.us@West] http://stream.cammonitorplus.net/1799/index.m3u8 (58 nights, dead:URLError)",
+    "Fox (United States) West (720p) [Fox.us@West] http://stream.cammonitorplus.net/1799/index.m3u8 (58 nights, dead:URLError)",
     "Fox Business Network (576p) [FoxBusinessNetwork.us@SD] https://tvsen6.aynaott.com/foxbusiness/index.m3u8 (18 nights, dead:404)",
     "Fox Sports HD [FoxSports.ar@HD] http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8 (15 nights, dead:404)",
     "France 3 Lorraine (1080p) [France3.fr@Lorraine] http://5.180.164.197:8080/FRANCE3/index.m3u8 (49 nights, dead:URLError)",
@@ -740,12 +700,12 @@
     "Galactica TV [GalacticaTV.pe@SD] https://stream.neux.site/memfs/e3f59eec-6b93-45e1-a2ab-c82381c2a9ec.m3u8 (11 nights, dead:404)",
     "Galaxy Premium (720p) [GalaxyPremium.id@SD] https://proxy-v.rctiplus.id/live/web/galaxyprem/index.m3u8 (32 nights, dead:URLError)",
     "Galaxy TV (Uganda) (720p) [Not 24/7] [GalaxyTV.ug@SD] https://stream.castr.com/6463248048d6cd3e143655b2/live_43351ad0f3b411ed81c78fcc31887c54/index.fmp4.m3u8 (58 nights, dead:404)",
-    "Galveston County TV (720p) [Not 24/7] [GalvestonCountyTV.us@SD] https://edge-f.swagit.com/live/galvestontx/smil:hd-16x9-1-a/playlist.m3u8 (58 nights, dead:503)",
+    "Galveston County TV (720p) [Not 24/7] [GalvestonCountyTV.us@SD] https://edge-f.swagit.com/live/galvestontx/smil:hd-16x9-1-a/playlist.m3u8 (58 nights, dead:TimeoutError)",
     "Garabito TV (720p) [GarabitoTV.cr@SD] https://59ef525c24caa.streamlock.net/garabitoTV/garabitotv/playlist.m3u8 (6 nights, dead:404)",
     "Gardenias TV (720p) [Not 24/7] [GardeniasTV.gt@SD] https://stream.oursnetworktv.com/latin/gardeniasTv/playlist.m3u8 (58 nights, dead:404)",
     "Garuda TV (1080p) [GarudaTV.id@SD] https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8 (8 nights, dead:404)",
     "Gazi TV (1080p) [GaziTV.bd@SD] http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8 (58 nights, dead:URLError)",
-    "GBS TV (720p) [Not 24/7] [GBSTV.ke@SD] https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8 (58 nights, dead:URLError)",
+    "GBS TV (720p) [Not 24/7] [GBSTV.ke@SD] https://goliveafrica.media:9998/live/647460ac1ddd6/index.m3u8 (58 nights, dead:404)",
     "Gex TV (1080p) [GexTV.cr@HD] https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8 (46 nights, dead:URLError)",
     "Ghost TV (712p) [Not 24/7] [GhostTV.br@SD] https://stmv.video.expressolider.com.br/ghostv/ghostv/playlist.m3u8 (15 nights, dead:URLError)",
     "Giggle Mug (576p) [GiggleMug.us@SD] https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8 (11 nights, dead:404)",
@@ -761,8 +721,8 @@
     "GNF TV (576p) [GNFTV.za@SD] https://oqgdrb8my4rm-hls-live.5centscdn.com/GNF02/bcea197d8b00f79cb716c6288a861000.sdp/playlist.m3u8 (58 nights, dead:404)",
     "GNT (1080p) [GNT.br@SD] http://170.82.202.31/GNT/index.m3u8 (58 nights, dead:URLError)",
     "GO TV (720p) [GOTV.py@SD] https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8 (9 nights, dead:404)",
-    "Gold TV (576p) [GoldTV.it@SD] https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8 (58 nights, dead:URLError)",
-    "Gold TV Sat (576p) [GoldTVSat.it@SD] https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8 (58 nights, dead:URLError)",
+    "Gold TV (576p) [GoldTV.it@SD] https://streaming.softwarecreation.it/GoldTv/GoldTv/playlist.m3u8 (58 nights, dead:404)",
+    "Gold TV Sat (576p) [GoldTVSat.it@SD] https://streaming.softwarecreation.it/GoldTvSat/GoldTvSat/playlist.m3u8 (58 nights, dead:404)",
     "Golden Eagle Cartoon (576p) [GoldenEagleCartoon.cn@SD] http://223.110.245.145/ott.js.chinamobile.com/PLTV/3/224/3221226303/index.m3u8 (58 nights, dead:URLError)",
     "Golden Edge (1080p) [GoldenEdge.mx@Panregional] http://15.204.196.147:22880/RECEPCION-GOLDEN_EDGE-LATAM-FHD/video.m3u8 (28 nights, dead:404)",
     "Golden Jade (1080p) [GoldenJade.hk@SD] http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8 (42 nights, dead:URLError)",
@@ -776,7 +736,7 @@
     "Green TV (1080p) [GreenTV.bd@SD] https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8 (47 nights, dead:404)",
     "Gribu visu zinat (576p) [Gribuvisuzinat.lv@SD] https://void.greenhosting.ru/HochuVjeZnat_Mpeg4/index.m3u8 (58 nights, dead:URLError)",
     "GSG TV (720p) [GSGTV.sv@SD] https://schurch1.bozztv.com/livecdn69/live/playlist.m3u8 (58 nights, dead:URLError)",
-    "GTN TV (1080p) [Not 24/7] [GTNTV.ke@SD] https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8 (58 nights, dead:URLError)",
+    "GTN TV (1080p) [Not 24/7] [GTNTV.ke@SD] https://goliveafrica.media:9998/live/644e07abdc1d3/index.m3u8 (58 nights, dead:404)",
     "GTV (Ghana) (540p) [GTV.gh@SD] https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8 (10 nights, dead:404)",
     "GTV (Guatemala) (768p) [Not 24/7] [GTV.gt@SD] https://cdn.streamhispanatv.net:3126/live/genesistvlive.m3u8 (58 nights, dead:URLError)",
     "GTV (Indonesia) HD (1080p) [GTV.id@HD] http://202.150.172.59/GTVHD/index.m3u8 (16 nights, dead:URLError)",
@@ -798,7 +758,7 @@
     "HBO Central Europe HD (1080p) [Geo-blocked] [HBOCentralEurope.hu@HD] http://141.94.193.53/HBO_HD/index.m3u8 (11 nights, dead:URLError)",
     "HBO Xtreme Latin America [HBOXtremeLatinAmerica.us@SD] http://181.78.61.202:8000/play/a02a (3 nights, dead:URLError)",
     "HC2 TV [HC2TV.bj@SD] https://stream.hc2tv.bj/2/live/stream.m3u8 (58 nights, dead:URLError)",
-    "Heaven Bound TV (480p) [Not 24/7] [HeavenBoundTV.ke@SD] https://goliveafrica.media:9998/live/62580b337c021/index.m3u8 (58 nights, dead:URLError)",
+    "Heaven Bound TV (480p) [Not 24/7] [HeavenBoundTV.ke@SD] https://goliveafrica.media:9998/live/62580b337c021/index.m3u8 (58 nights, dead:404)",
     "Hegyvidek TV [HegyvidekTV.hu@SD] https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8 (58 nights, dead:404)",
     "HEi Now (1080p) [HEiNow.py@SD] https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion (3 nights, dead:404)",
     "Heilongjiang TV (1080p) [HeilongjiangTV.cn@SD] http://223.110.245.161/ott.js.chinamobile.com/PLTV/3/224/3221227492/index.m3u8 (58 nights, dead:URLError)",
@@ -822,7 +782,7 @@
     "Hits 360 TV (720p) [Not 24/7] [Hits360TV.do@SD] http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8 (58 nights, dead:URLError)",
     "HiTV [HiTV.vn@SD] https://freem3u.xyz/api/live/play.m3u8?vid=32 (4 nights, dead:502)",
     "HLAQ-DTV (1080p) [Not 24/7] [HLAQDTV.kr@SD] http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8 (58 nights, dead:URLError)",
-    "HLC TV (480p) [Not 24/7] [HLCTV.ke@SD] https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8 (58 nights, dead:URLError)",
+    "HLC TV (480p) [Not 24/7] [HLCTV.ke@SD] https://goliveafrica.media:9998/live/627d06e001aaf/index.m3u8 (58 nights, dead:404)",
     "HLCN-DTV (1080p) [HLCNDTV.kr@SD] https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8 (58 nights, dead:URLError)",
     "HLCX-DTV (450p) [HLCXDTV.kr@SD] https://5ee9633b25727.streamlock.net/jmbc_tv/_definst_/jmbc_tv.stream/playlist.m3u8 (58 nights, dead:URLError)",
     "HLDE-DTV (540p) [HLDEDTV.kr@SD] http://203.251.91.122:1935/on-air-Backup/tv/playlist.m3u8 (58 nights, dead:URLError)",
@@ -854,12 +814,11 @@
     "Hype Visual Radio (1080p) [HypeVisualRadio.nl@SD] https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8 (23 nights, dead:404)",
     "I-UA.tv (1080p) [IUAtv.ua@SD] https://kie2.cdn.i-ua.tv/hlsme/iuatv.m3u8 (58 nights, dead:404)",
     "ICC plus (1080p) [ICCplus.us@SD] https://icchls.wns.live/hls/stream.m3u8 (58 nights, dead:404)",
-    "ICTV (480p) [Not 24/7] [ICTV.ke@SD] https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8 (58 nights, dead:URLError)",
+    "ICTV (480p) [Not 24/7] [ICTV.ke@SD] https://goliveafrica.media:9998/live/659a7f33bed3f/index.m3u8 (58 nights, dead:404)",
     "Ideaal TV (480p) [Not 24/7] [IdeaalTV.nl@SD] https://ms2.mx-cd.net/dtv-09/236-2051366/Ideaal_TV.smil/playlist.m3u8 (58 nights, dead:404)",
     "Ignite Television (1080p) [Not 24/7] [IgniteTelevision.gy@SD] https://rpn.bozztv.com/ignitelive/ignitetv/ignitetv/tracks-v1a1/mono.m3u8 (29 nights, dead:404)",
     "Illusion+ (576p) [IllusionPlus.ru@SD] http://176.118.197.101/Illuzion+/index.m3u8 (25 nights, dead:404)",
     "Ilm va Tabiat (1080p) [IlmvaTabiat.tj@SD] https://live.teleradiocom.tj/15/3m.m3u8 (58 nights, dead:URLError)",
-    "Imai TV (576i) [ImaiTV.lk@SD] https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8 (10 nights, dead:404)",
     "Iman TV (480p) [ImanTV.us@SD] https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8 (58 nights, dead:URLError)",
     "Imas TV Ciudad Real (1080p) [Not 24/7] [ImasTVCiudadReal.es@SD] https://secure3.todostreaming.es/live/imastv-livestream.m3u8 (3 nights, dead:404)",
     "Impact TV (Burkina Faso) [ImpactTV.bf@SD] https://edge11.vedge.infomaniak.com/livecast/ik:impacttv-2/manifest.m3u8 (58 nights, dead:404)",
@@ -880,7 +839,6 @@
     "Istoriya (576p) [Istoriya.ru@SD] http://31.148.48.15/Istoriya/index.m3u8 (3 nights, dead:URLError)",
     "Italia 7 (576p) [Italia7.it@SD] http://151.0.207.99:1935/italia7/italia7/playlist.m3u8 (58 nights, dead:URLError)",
     "Italianissimo (360p) [Not 24/7] [Italianissimo.ve@SD] https://vcp.myplaytv.com/italianissimo/italianissimo/playlist.m3u8 (58 nights, dead:404)",
-    "IVC Panregional (1080p) [IVC.ve@Panregional] http://186.33.57.100:8000/play/a25t/index.m3u8 (9 nights, dead:404)",
     "Jacal Canal 5 (720p) [Not 24/7] [JacalCanal5.gt@SD] https://stream.oursnetworktv.com/latin/jacaltv/playlist.m3u8 (58 nights, dead:404)",
     "Jade (1080p) [Jade.hk@SD] http://103.172.187.30:12000/stream/mytv/null-1/master.m3u8 (42 nights, dead:URLError)",
     "Jahonnamo (1080p) [Jahonnamo.tj@SD] https://live.teleradiocom.tj/4/3m.m3u8 (58 nights, dead:URLError)",
@@ -889,7 +847,7 @@
     "Jamaica Online TV (1080p) [Not 24/7] [JamaicaOnlineTV.jm@SD] https://tvsw7-hls.secdn.net/tvsw7-chorigin/play/prod-bb11dd0e11ca45229a3f58aeff5213d8/playlist.m3u8 (58 nights, dead:URLError)",
     "Jazz TV (1080p) [Not 24/7] [JazzTV.mk@SD] https://stream.nasatv.com.mk/jazztv/hls/jazztv_live.m3u8 (11 nights, dead:404)",
     "JBN (720p) [Not 24/7] [JBN.ni@SD] https://hdbox.chunklistv.com/live?stream=jbn39 (49 nights, dead:502)",
-    "JCM TV (720p) [Not 24/7] [JCMTV.ke@SD] https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8 (58 nights, dead:URLError)",
+    "JCM TV (720p) [Not 24/7] [JCMTV.ke@SD] https://goliveafrica.media:9998/live/646c92d07b16c/index.m3u8 (58 nights, dead:404)",
     "Jehova Nissi (720p) [JehovaNissi.gt@SD] https://stream.oursnetworktv.com/latin/nissiGtmH/playlist.m3u8 (58 nights, dead:404)",
     "Jehova TV [JehovaTV.hn@SD] https://mp.panelchs.com:1936/8038/8038/playlist.m3u8 (58 nights, dead:URLError)",
     "Jiangsu City Channel (576p) [JiangsuCityChannel.cn@SD] http://183.207.248.71/gitv/live1/G_JSCS/G_JSCS (58 nights, dead:URLError)",
@@ -928,7 +886,7 @@
     "Kanal D2 (1080i) [KanalD2.ro@SD] https://stream2.kanald.ro/iphone/knd2-live.m3u8 (18 nights, dead:404)",
     "Kanal D (Romania) (480p) [KanalD.ro@SD] https://stream1.kanald.ro/iphone/knd-live.m3u8 (16 nights, dead:404)",
     "Karibena (720p) [Karibena.pe@SD] http://187.102.210.46/KARIBENA/index.m3u8 (4 nights, dead:404)",
-    "Kass TV (720p) [Not 24/7] [KassTV.ke@SD] https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8 (58 nights, dead:URLError)",
+    "Kass TV (720p) [Not 24/7] [KassTV.ke@SD] https://goliveafrica.media:9998/live/62f643cdca8cf/index.m3u8 (58 nights, dead:404)",
     "KassouaTV (720p) [KassouaTV.bj@SD] https://playtv4k.live/live/kassouatv/index.m3u8 (58 nights, dead:404)",
     "Kay2 HD (1080p) [Kay2HD.pk@SD] http://103.250.28.74:8000/play/a027/index.m3u8 (58 nights, dead:URLError)",
     "KBC News (1080p) [KBCNews.in@SD] https://stream.ottlive.co.in/kbcnews/index.m3u8 (7 nights, dead:404)",
@@ -963,7 +921,7 @@
     "KSTV Uganda [KSTVUganda.ug@SD] https://live.esteem.africa/kstv/hls/0/stream.m3u8 (58 nights, dead:404)",
     "KTO (404p) [Not 24/7] [KTO.fr@SD] https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8 (58 nights, dead:400)",
     "Kto est kto (576p) [Ktoestkto.ru@SD] http://31.148.48.15/Kto_est_kto/index.m3u8 (18 nights, dead:URLError)",
-    "KTV (Indonesia) (720p) [KTV.id@SD] https://flv.intechmedia.net/live/ch118.m3u8 (18 nights, dead:404)",
+    "KTV (Indonesia) (720p) [KTV.id@SD] https://flv.intechmedia.net/live/ch118.m3u8 (18 nights, dead:URLError)",
     "L1 (1080p) [L1.pe@SD] http://45.4.1.201:8000/play/a1ai/index.m3u8 (58 nights, dead:URLError)",
     "La 98.1 TV (720p) [Not 24/7] [La981TV.hn@SD] https://6019dcac4147f.streamlock.net:9443/la98/Invosa/playlist.m3u8 (58 nights, dead:URLError)",
     "La Que Buena Atlanta [LaQueBuenaAtlanta.us@SD] https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8 (4 nights, dead:404)",
@@ -1008,7 +966,7 @@
     "LM TV French (720p) [Not 24/7] [LMTVFrench.ci@SD] https://video1.getstreamhosting.com:1936/8282/8282/playlist.m3u8 (58 nights, dead:404)",
     "LN247 (1080p) [LN247.ng@SD] https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3a316.sdp/playlist.m3u8 (58 nights, dead:404)",
     "Logos TV Kids (720p) [Not 24/7] [LogosTVKids.es@SD] https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8 (3 nights, dead:404)",
-    "Lolwe TV (576p) [Not 24/7] [LolweTV.ke@SD] https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8 (24 nights, dead:URLError)",
+    "Lolwe TV (576p) [Not 24/7] [LolweTV.ke@SD] https://goliveafrica.media:9998/live/62580e144eb43/index.m3u8 (24 nights, dead:404)",
     "Lost Cartoon Treasures (480p) [LostCartoonTreasures.us@SD] https://playout.vidiyo.com/api/v1/streams/5102dc262c0f002feeae12cb460b930e92c05996e6aab9a08d48a72b103759df/playlist/480p.m3u8 (23 nights, dead:404)",
     "LotPlus TV (720p) [LotPlusTV.pe@SD] https://ontvcable.streamottmas.workers.dev/ontvcable.m3u8 (58 nights, dead:502)",
     "Love TV (1080p) [Not 24/7] [LoveTV.mk@SD] https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8 (11 nights, dead:404)",
@@ -1018,7 +976,7 @@
     "LTV (720p) [Not 24/7] [LTV.hn@SD] https://5e85d90130e77.streamlock.net/6022/6022/playlist.m3u8 (58 nights, dead:404)",
     "Lucas & Friends [LucasFriends.us@SD] https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8 (56 nights, dead:404)",
     "Luxe TV (1080p) [LuxeTV.lu@SD] http://103.154.3.101:5001/live/1736.m3u8 (58 nights, dead:URLError)",
-    "Luyaa TV (480p) [Not 24/7] [LuyaaTV.ke@SD] https://goliveafrica.media:9998/live/659e7c6432815/index.m3u8 (58 nights, dead:URLError)",
+    "Luyaa TV (480p) [Not 24/7] [LuyaaTV.ke@SD] https://goliveafrica.media:9998/live/659e7c6432815/index.m3u8 (58 nights, dead:404)",
     "M1 (Ukraine) (1080p) [M1.ua@SD] http://dtv.vol.net.ua/M1-HD/index.m3u8 (49 nights, dead:URLError)",
     "M3U World 4K (1080p) [M3UWorld4K.bd@HD] https://m3uworld4k.paid4k.workers.dev/index.m3u8 (3 nights, dead:404)",
     "M Entertainment Channel (720p) [MEntertainmentChannel.mm@SD] https://mmtvs.exliatycl.online/mchannel/stream.m3u8 (13 nights, dead:404)",
@@ -1032,7 +990,7 @@
     "Markiza TN Live [MarkizaTNLive.sk@SD] http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-adhoc12/live_fullhd?offsetSeconds=0 (25 nights, dead:400)",
     "Marquee Sports Network (576p) [MarqueeSportsNetwork.us@SD] https://tvsen6.aynaott.com/MarqueeSportsNetwork/index.m3u8 (18 nights, dead:404)",
     "Masala TV (576p) [MasalaTV.pk@SD] http://103.250.28.74:8000/play/a02x/index.m3u8 (58 nights, dead:URLError)",
-    "Mashariki TV (720p) [Not 24/7] [MasharikiTV.ke@SD] https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8 (58 nights, dead:URLError)",
+    "Mashariki TV (720p) [Not 24/7] [MasharikiTV.ke@SD] https://goliveafrica.media:9998/live/634adc0806f2b/index.m3u8 (58 nights, dead:404)",
     "Mashriq TV (576p) [MashriqTV.pk@SD] http://103.250.28.74:8000/play/a02s/index.m3u8 (58 nights, dead:URLError)",
     "Master's TV (720p) [MastersTV.ng@SD] https://mn-nl.mncdn.com/commectv_live/masterstv/index.m3u8 (58 nights, dead:RemoteDisconnected)",
     "Match4 (1080p) [Match4.hu@SD] http://141.94.193.53/Match4_HD/index.m3u8 (11 nights, dead:URLError)",
@@ -1043,7 +1001,7 @@
     "Matrix TV Yogyakarta (720p) [MatrixTVYogyakarta.id@HD] https://stream.matrixtv.id/hls/0/stream.m3u8 (58 nights, dead:URLError)",
     "MAX4 (1080p) [MAX4.hu@SD] http://141.94.193.53/MAX4_HD/index.m3u8 (11 nights, dead:URLError)",
     "Maxima TV [MaximaTV.ve@SD] https://maximatv.net/hls/stream.m3u8 (4 nights, dead:404)",
-    "MaxTV [Not 24/7] [MaxTV.co@HD] https://inliveserver.com:1936/8078/8078/playlist.m3u8 (58 nights, dead:TimeoutError)",
+    "MaxTV [Not 24/7] [MaxTV.co@HD] https://inliveserver.com:1936/8078/8078/playlist.m3u8 (58 nights, dead:RemoteDisconnected)",
     "Maya Channel [MayaChannel.th@SD] http://146.88.62.69:1935/Transcoder/มายาHD.stream_576p/playlist.m3u8 (58 nights, dead:UnicodeEncodeError)",
     "MBC Gyeongnam TV (1080p) [Not 24/7] [MBCGyeongnamTV.kr@SD] https://624a79c87201d.streamlock.net/MBCTV/TV1.stream/playlist.m3u8 (58 nights, dead:URLError)",
     "MCM Top (Russia) (576p) [MCMTop.ru@SD] http://46.32.176.50/mcmtop/index.m3u8 (58 nights, dead:URLError)",
@@ -1079,7 +1037,7 @@
     "MMA TV (576p) [MMATV.us@SD] http://31.148.48.15/M1_Global/index.m3u8 (58 nights, dead:URLError)",
     "MNM (720p) [MNM.be@SD] https://live-radio-cf-vrt.akamaized.net/groupa/live/bac277a1-306d-44a0-8e2e-e5b9c07fa270/live.isml/.m3u8 (58 nights, dead:400)",
     "MNTV [MNTV.mz@SD] https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8 (32 nights, dead:404)",
-    "MOF TV [MOFTV.ke@SD] https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8 (58 nights, dead:URLError)",
+    "MOF TV [MOFTV.ke@SD] https://goliveafrica.media:9998/live/6425a6efa15c8/index.m3u8 (58 nights, dead:404)",
     "MOGPA TV [MOGPATV.gh@SD] https://bk7l2r2nyx53-hls-live.5centscdn.com/ablazetv/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8 (58 nights, dead:404)",
     "MOGPA TV Plus [MOGPATVPlus.gh@SD] https://bk7l2r2nyx53-hls-live.5centscdn.com/mogpatvplus/2567a5ec9705eb7ac2c984033e06189d.sdp/playlist.m3u8 (58 nights, dead:404)",
     "Monara TV (720p) [Not 24/7] [MonaraTV.lk@SD] https://jk3lz8xklw79-hls-live.5centscdn.com/lpl/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8 (58 nights, dead:404)",
@@ -1095,7 +1053,7 @@
     "MRT 2 [Geo-blocked] [MRT2.mk@SD] https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MRT_2)/index.m3u8 (58 nights, dead:URLError)",
     "MRT Sobraniski kanal [Geo-blocked] [MRTSobraniskikanal.mk@SD] https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(Sobraniski_Kanal)/index.m3u8 (58 nights, dead:URLError)",
     "MS NOW (432p) [MSNOW.us@SD] https://tvsen6.aynaott.com/msnbc/index.m3u8 (18 nights, dead:404)",
-    "MSJ TV (1080p) [MSJTV.kh@SD] https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8 (58 nights, dead:TimeoutError)",
+    "MSJ TV (1080p) [MSJTV.kh@SD] https://live-ali7.tv360.metfone.com.kh/live/myStream/playlist.m3u8 (58 nights, dead:502)",
     "MTM [Geo-blocked] [MTM.mk@SD] https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(MTM)/index.m3u8 (58 nights, dead:URLError)",
     "MTN (720p) [MTN.kr@SD] http://183.110.27.87/mtnlive/720/playlist.m3u8 (58 nights, dead:URLError)",
     "MTV (Japan) [MTV.jp@SD] http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun (11 nights, dead:URLError)",
@@ -1108,7 +1066,7 @@
     "Multivision Sports (720p) [Not 24/7] [MultivisionSports.gt@SD] https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8 (58 nights, dead:500)",
     "Musavision (1080p) [Musavision.do@SD] https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8 (7 nights, dead:404)",
     "MusicTop (1080p) [MusicTop.ar@SD] https://stream-gtlc.telecentro.net.ar/hls/musictophls/0/playlist.m3u8 (13 nights, dead:400)",
-    "Muugi TV (480p) [Not 24/7] [MuugiTV.ke@SD] https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8 (58 nights, dead:URLError)",
+    "Muugi TV (480p) [Not 24/7] [MuugiTV.ke@SD] https://goliveafrica.media:9998/live/62b3ffb71a3d6/index.m3u8 (58 nights, dead:404)",
     "Muzyka Pervogo (576p) [MuzykaPervogo.ru@SD] http://88.212.15.50/live/test_muzyka_pervogo/playlist.m3u8 (16 nights, dead:503)",
     "MuzzOne [MuzzOne.kz@SD] https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8 (58 nights, dead:URLError)",
     "My Cinema [Geo-blocked] [MyCinema.id@SD] https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8 (58 nights, dead:URLError)",
@@ -1136,7 +1094,7 @@
     "NBC (1080p) [NBC.us@East] http://stream.cammonitorplus.net/1785/index.m3u8 (44 nights, dead:URLError)",
     "NBC West (720p) [NBC.us@West] http://stream.cammonitorplus.net/1800/index.m3u8 (58 nights, dead:URLError)",
     "NDTV LANKA (1080p) [NDTVLANKA.lk@SD] https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8 (58 nights, dead:404)",
-    "Ndurumeni TV (480p) [Not 24/7] [NdurumeniTV.ke@SD] https://goliveafrica.media:9998/live/6389d571d20af/index.m3u8 (3 nights, dead:URLError)",
+    "Ndurumeni TV (480p) [Not 24/7] [NdurumeniTV.ke@SD] https://goliveafrica.media:9998/live/6389d571d20af/index.m3u8 (3 nights, dead:404)",
     "Nei Monggol TV 2 Mongolian Culture Channel [NeiMonggolTV2MongolianCultureChannel.cn@SD] http://1.24.190.98:10080/hls/40/index.m3u8 (58 nights, dead:URLError)",
     "Neo News (1080p) [NeoNews.pk@SD] http://103.250.28.74:8000/play/a01p/index.m3u8 (58 nights, dead:URLError)",
     "Neo TV (Peru) (720p) [NeoTV.pe@SD] http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8 (10 nights, dead:404)",
@@ -1149,7 +1107,7 @@
     "News12+ New York (1080p) [Geo-blocked] [News12PlusNewYork.us@HD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12PLUS_H_NYC_A1/index_new.m3u8 (11 nights, dead:408)",
     "News12 Bronx (1080p) [Geo-blocked] [News12Bronx.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12XH_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
     "News12 Brooklyn (720p) [Geo-blocked] [News12Brooklyn.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12KH_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
-    "News12 Conneticut (1080p) [Geo-blocked] [News12Conneticut.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
+    "News12 Conneticut (1080p) [Geo-blocked] [News12Conneticut.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12CH_FFLD_MILF_A1/index_new.m3u8?omap=https (11 nights, dead:400)",
     "News12 Hudson Valley (1080p) [Geo-blocked] [News12HudsonValley.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12HH_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
     "News12 Long Island (1080p) [Geo-blocked] [News12LongIsland.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12LH_WEST_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
     "News12 New Jersey (1080p) [Geo-blocked] [News12NewJersey.us@SD] https://mdc.ott.alticeusa.net/live4.ott.optimum.net/live4-uploads/N12JH_CENT_A1/index_new.m3u8?omap=https (11 nights, dead:408)",
@@ -1159,7 +1117,7 @@
     "Next TV (1080p) [Not 24/7] [NextTV.kg@SD] http://gohoski.fvds.ru:3000/mediabay/601/playlist.m3u8 (58 nights, dead:URLError)",
     "Nexus TV (576p) [NexusTV.bd@SD] https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8 (18 nights, dead:404)",
     "NHK World-Japan HD (1080p) [NHKWorldJapan.jp@HD] https://freem3u.xyz/api/live/play.m3u8?vid=106 (4 nights, dead:502)",
-    "Nice TV Kenya (720p) [Not 24/7] [NiceTVKenya.ke@SD] https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8 (58 nights, dead:URLError)",
+    "Nice TV Kenya (720p) [Not 24/7] [NiceTVKenya.ke@SD] https://goliveafrica.media:9998/live/64ada04aa7678/index.m3u8 (58 nights, dead:404)",
     "Nick Jr. (Croatia) (576p) [NickJr.hr@SD] http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8 (41 nights, dead:URLError)",
     "Nick Jr. (Poland) (576i) [NickJr.pl@SD] http://92.114.85.87:8013/play/a004/index.m3u8 (11 nights, dead:URLError)",
     "Nickelodeon (Croatia) (720p) [Nickelodeon.hr@SD] http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8 (41 nights, dead:URLError)",
@@ -1170,7 +1128,7 @@
     "Nickelodeon Flanders [NickelodeonFlanders.be@SD] http://93.92.17.139:9981/stream/channelid/788918401?profile=pass (6 nights, dead:RemoteDisconnected)",
     "Nicktoons Adria (528p) [NicktoonsAdria.hr@SD] http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8 (41 nights, dead:URLError)",
     "Ningxia Satellite Channel (576p) [NingxiaSatelliteChannel.cn@SD] http://39.134.115.163:8080/PLTV/88888910/224/3221225726/index.m3u8 (58 nights, dead:URLError)",
-    "Njata TV (576p) [Not 24/7] [NjataTV.ke@SD] https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8 (58 nights, dead:URLError)",
+    "Njata TV (576p) [Not 24/7] [NjataTV.ke@SD] https://goliveafrica.media:9998/live/625816e585a2b/index.m3u8 (58 nights, dead:404)",
     "Norte TV (720p) [Not 24/7] [NorteTV.ar@SD] https://ntvcanal7.com.ar:81/dash/stream.mpd (2 nights, dead:404)",
     "Nos Isla TV (1080p) [Not 24/7] [NosIslaTV.aw@SD] https://backend-server-dot-telearuba-app.appspot.com/media/livestream23/playlist.m3u8 (58 nights, dead:503)",
     "Nos Pais (720p) [Not 24/7] [NosPais.cw@SD] https://5f86a49aedff6.streamlock.net/nos_pais_24_7/nos_pais_24_7/playlist.m3u8 (58 nights, dead:URLError)",
@@ -1223,7 +1181,6 @@
     "One Planet (1080p) [OnePlanet.ua@SD] http://dtv.vol.net.ua/OnePlanet/index.m3u8 (49 nights, dead:URLError)",
     "ONE-TV (720p) [Not 24/7] [ONETV.cd@SD] https://core.live-apc.eu:5443/LiveApp/streams/backup.m3u8 (58 nights, dead:URLError)",
     "Online TV Nusantara (720p) [Not 24/7] [OnlineTVNusantara.id@SD] https://5bf7b725107e5.streamlock.net/onlinetvnusantara/onlinetvnusantara/playlist.m3u8 (58 nights, dead:404)",
-    "Onza TV (1080p) [OnzaTV.ve@SD] https://streaming.hostpannel.lat/hls/video_156/index.m3u8 (5 nights, dead:404)",
     "Opinionsur (720p) [Opinionsur.cl@SD] https://183.bozztv.com/giatv/giatv-opinionsurc/opinionsurc/playlist.m3u8 (58 nights, dead:URLError)",
     "Orszaggyules: OGY plenaris (720p) [Not 24/7] [OrszaggyulesOGYplenaris.hu@SD] http://plenaris.parlament.hu:1935/edgelive/smil:mkogyplen.smil/playlist.m3u8 (58 nights, dead:URLError)",
     "Orszaggyules: OGY TAB (720p) [Not 24/7] [OrszaggyulesOGYTAB.hu@SD] http://tab.parlament.hu:1935/edgelive/smil:mkogytab.smil/playlist.m3u8 (58 nights, dead:URLError)",
@@ -1254,7 +1211,7 @@
     "Phoenix InfoNews Channel (720p) [PhoenixInfoNewsChannel.hk@SD] http://223.110.245.167/ott.js.chinamobile.com/PLTV/3/224/3221226923/index.m3u8 (58 nights, dead:URLError)",
     "PI MEDIA TV (1080p) [PIMEDIATV.bo@SD] https://183.giatvcdn.com/ssh101/ssh101/bolivianews/playlist.m3u8 (12 nights, dead:404)",
     "Piera TV (720p) [Not 24/7] [PieraTV.es@SD] http://51.254.47.72:1935/piera/smil:piera.smil/master.m3u8 (58 nights, dead:URLError)",
-    "Pillar TV (720p) [Not 24/7] [PillarTV.ke@SD] https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8 (58 nights, dead:URLError)",
+    "Pillar TV (720p) [Not 24/7] [PillarTV.ke@SD] https://goliveafrica.media:9998/live/627e198474bd1/index.m3u8 (58 nights, dead:404)",
     "Pingviins (720p) [Pingviins.lv@SD] https://sirius.greenhosting.ru/PingvinRu/video.m3u8 (58 nights, dead:URLError)",
     "Pingxiang TV News Channel (576p) [Not 24/7] [PingxiangTVNewsChannel.cn@SD] http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8 (58 nights, dead:ConnectionResetError)",
     "PK Sports (720p) [PKSports.pk@SD] https://lbgo.bozztv.com/ssh101/ssh101/pksportshd/playlist.m3u8 (46 nights, dead:URLError)",
@@ -1341,7 +1298,7 @@
     "RadioMensaje TV (720p) [RadioMensajeTV.us@SD] https://eu1.servers10.com:8081/8230/index.m3u8 (51 nights, dead:404)",
     "Radost Moya (576p) [RadostMoya.ru@SD] http://31.148.48.15/Radost_moya/index.m3u8 (58 nights, dead:URLError)",
     "Rai Gulp (1080p) [RaiGulp.it@SD] http://5.180.164.197:8080/RAIGULP/index.m3u8 (49 nights, dead:URLError)",
-    "Raia TV (720p) [Not 24/7] [RaiaTV.ke@SD] https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8 (58 nights, dead:URLError)",
+    "Raia TV (720p) [Not 24/7] [RaiaTV.ke@SD] https://goliveafrica.media:9998/live/64873b6222c93/index.m3u8 (58 nights, dead:404)",
     "Rakosmente TV (720p) [RakosmenteTV.hu@SD] http://rakosmentetv.hu:8080/hls/rmtv.m3u8 (58 nights, dead:URLError)",
     "Raly TV (720p) [RalyTV.mx@SD] https://cloudvideo.servers10.com:8081/8072/index.m3u8 (51 nights, dead:404)",
     "Ranchenato TV (1080p) [RanchenatoTV.co@SD] http://181.78.12.119:16123/play/ch15/index.m3u8 (4 nights, dead:URLError)",
@@ -1398,7 +1355,7 @@
     "RTTV (720p) [Not 24/7] [RTTV.cr@SD] https://cloudvideo.servers10.com:19360/8212/8212.m3u8 (58 nights, dead:404)",
     "RTV (South Korea) (720p) [RTV.kr@SD] https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8 (58 nights, dead:URLError)",
     "RTV Arnhem TV (480p) [Not 24/7] [RTVArnhemTV.nl@SD] https://ms2.mx-cd.net/tv/163-669433/RTV_Arnhem.smil/playlist.m3u8 (58 nights, dead:404)",
-    "RTV El Vendrell (1080p) [RTVElVendrell.es@SD] https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:live.smil/playlist.m3u8 (4 nights, dead:404)",
+    "RTV El Vendrell (1080p) [RTVElVendrell.es@SD] https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:live.smil/playlist.m3u8 (4 nights, dead:TimeoutError)",
     "RTV Glas Drine (404p) [Not 24/7] [RTVGlasDrine.ba@SD] http://glasdrine.cutuk.net:8081/433ssdsw/GlasDrineSD/playlist.m3u8 (58 nights, dead:URLError)",
     "RTV GO! (1080p) [Not 24/7] [RTVGO.nl@SD] http://59132e529e3d1.streamlock.net:1935/Groningen1/Groningen1/playlist.m3u8 (58 nights, dead:URLError)",
     "RTV NOF Achtkarspelen & Tytsjerksteradiel (720p) [RTVNOFAchtkarspelenTytsjerksteradiel.nl@SD] https://5e6ab219de8f5.streamlock.net/rtvnof/rtvnof/playlist.m3u8 (58 nights, dead:URLError)",
@@ -1421,7 +1378,6 @@
     "Saab TV (576p) [SaabTV.so@SD] https://ap02.iqplay.tv:8082/iqb8002/s03btv/playlist.m3u8 (58 nights, dead:URLError)",
     "Saang (720p) [Saang.in@SD] https://samitaorigin.tangotv.in/SAANGTV/SAMITAORIGIN/index.m3u8 (10 nights, dead:404)",
     "SAB TV (1080p) [SABTV.pk@SD] https://ml-pull-dvc-myco.io:2096/SAB_ENTERTAINMENT/tracks-v1a1/mono.ts.m3u8 (58 nights, dead:URLError)",
-    "Salam TV (720p) [SalamTV.id@SD] https://live.salamtelevisi.com/hls/0/stream.m3u8 (2 nights, dead:530)",
     "Salto 4 (720p) [Salto4.nl@SD] https://salto-streams.nl/hls/sotv2.m3u8 (57 nights, dead:TimeoutError)",
     "Salto ADE (720p) [SaltoADE.nl@SD] https://live.salto.nl/hls/at5.m3u8 (57 nights, dead:500)",
     "Salto Brasa Music (1080p) [SaltoBrasaMusic.nl@SD] https://salto-streams.nl/hls/sotv1.m3u8 (57 nights, dead:TimeoutError)",
@@ -1439,7 +1395,6 @@
     "SBC TV (720p) [Not 24/7] [SBCTV.so@SD] http://cdn.mediavisionuae.com:1935/live/sbctv.stream/playlist.m3u8 (58 nights, dead:URLError)",
     "SBT Kids (1080p) [Geo-blocked] [SBTKids.br@SD] https://8994803e454548319ffc0775bc04e0c1.mediatailor.us-east-1.amazonaws.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/SSAI-TVZyn/index.m3u8 (58 nights, dead:504)",
     "Sci Fi (Poland) (1080p) [SciFi.pl@SD] http://92.114.85.87:8003/play/a007/index.m3u8 (11 nights, dead:URLError)",
-    "SBTV (1080p) [Not 24/7] [SBTV.hr@SD] https://live.leveex.hr/hls/live.m3u8 (2 nights, dead:404)",
     "SCTV [SCTV.id@SD] http://202.150.172.59/SCTV/tracks-v1a1/mono.m3u8 (16 nights, dead:URLError)",
     "Sea TV (360p) [SeaTV.lv@SD] http://dtv.vol.net.ua/Sea_TV_HD/index.m3u8 (58 nights, dead:URLError)",
     "Semarang TV (720p) [SemarangTV.id@SD] http://116.254.112.74/hls/cakralive.m3u8 (58 nights, dead:URLError)",
@@ -1508,7 +1463,6 @@
     "SportsMax News (1080p) [SportsMaxNews.ve@SD] http://181.79.86.130:8000/play/a081/index.m3u8 (40 nights, dead:URLError)",
     "SQCS Canal 4 (1080p) [SQCSCanal4.mx@SD] https://video0.rogohosting.com:19360/4982/4982.m3u8 (58 nights, dead:404)",
     "SRF (1080p) [SRF.de@SD] https://58de7a369a9c4.streamlock.net/srf/stream_720p/playlist.m3u8 (58 nights, dead:URLError)",
-    "SRK TV (1080p) [SRKTV.in@SD] https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8 (4 nights, dead:404)",
     "Star Asia (720p) [StarAsia.pk@SD] http://103.250.28.74:8000/play/a010/index.m3u8 (58 nights, dead:URLError)",
     "Star Channel (Portugal) [StarChannel.pt@SD] http://znty.dyndns.org:5010/hls/fox.m3u8 (58 nights, dead:URLError)",
     "Star Comedy [StarComedy.pt@SD] http://znty.dyndns.org:5010/hls/foxcomedy.m3u8 (58 nights, dead:URLError)",
@@ -1767,7 +1721,7 @@
     "TV Poprad (1080p) [Not 24/7] [TVPoprad.sk@SD] http://213.81.153.221:8080/poprad (58 nights, dead:URLError)",
     "TV Ra Tim Bum (720p) [TVRaTimBum.br@SD] http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8 (58 nights, dead:URLError)",
     "TV Republika [TVRepublika.pl@SD] http://92.114.85.87:8018/play/a008/index.m3u8 (11 nights, dead:URLError)",
-    "TV Ripolles (1080p) [TVRipolles.es@SD] https://liveingesta318.cdnmedia.tv/tvripolleslive/smil:live.smil/playlist.m3u8?DVR= (4 nights, dead:404)",
+    "TV Ripolles (1080p) [TVRipolles.es@SD] https://liveingesta318.cdnmedia.tv/tvripolleslive/smil:live.smil/playlist.m3u8?DVR= (4 nights, dead:TimeoutError)",
     "TV Rivera [Not 24/7] [TVRivera.co@SD] https://movil.ejeserver.com/live/tvrivera.m3u8 (58 nights, dead:404)",
     "TV Safina (1080p) [TVSafina.tj@SD] https://live.teleradiocom.tj/2/3m.m3u8 (58 nights, dead:URLError)",
     "TV Sayohi (1080p) [TVSayohi.tj@SD] https://live.teleradiocom.tj/16/3m.m3u8 (58 nights, dead:URLError)",
@@ -1843,15 +1797,14 @@
     "UNIANDES TV (720p) [Not 24/7] [UNIANDESTV.ec@SD] https://video.compuwebecuador.com:3323/live/uniandeslive.m3u8 (4 nights, dead:404)",
     "Unica TV (720p) [Not 24/7] [UnicaTV.gt@SD] https://cdn.streamhispanatv.net:3642/live/unicatvlive.m3u8 (58 nights, dead:URLError)",
     "Unikum (576p) [Unikum.ru@SD] http://31.148.48.15/Detskiy/index.m3u8 (58 nights, dead:URLError)",
-    "Union TV (1080p) [UnionTV.py@SD] https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8 (5 nights, dead:404)",
     "UniTV Porto Alegre (480p) [UniTVPortoAlegre.br@SD] http://unitvaovivo.ufrgs.br:8080/live.ogg (58 nights, dead:URLError)",
     "Univision Tlnovelas (1080p) [UnivisionTlnovelas.us@SD] http://45.6.4.35/TELENOVELAS/index.m3u8 (58 nights, dead:URLError)",
     "UPL.TV [UPLTV.ua@SD] http://dtv.vol.net.ua/UPL-TV/index.m3u8 (58 nights, dead:URLError)",
     "Uppera Balkan (720p) [Geo-blocked] [UpperaBalkan.at@SD] http://89.187.168.245:8080/live/sUPPERchannel2/index.m3u8 (58 nights, dead:URLError)",
-    "Urejesho TV Africa (360p) [Not 24/7] [UrejeshoTVAfrica.ke@SD] https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8 (58 nights, dead:URLError)",
+    "Urejesho TV Africa (360p) [Not 24/7] [UrejeshoTVAfrica.ke@SD] https://goliveafrica.media:9998/live/64a26e4dd21a3/index.m3u8 (58 nights, dead:404)",
     "USIL TV (1080p) [USILTV.pe@SD] https://eu1.servers10.com:8081/8162/index.m3u8 (23 nights, dead:404)",
     "UTV (Ecuador) (1080p) [Geo-blocked] [UTV.ec@SD] https://streaming.utn.edu.ec/hls/canal1.m3u8 (15 nights, dead:URLError)",
-    "UTV (Kenya) (240p) [Not 24/7] [UTV.ke@SD] https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8 (58 nights, dead:URLError)",
+    "UTV (Kenya) (240p) [Not 24/7] [UTV.ke@SD] https://goliveafrica.media:9998/live/62580d78ac508/index.m3u8 (58 nights, dead:404)",
     "Valles Visio (1080p) [VallesVisio.es@SD] https://liveingesta318.cdnmedia.tv/vallesvisiotvlive/smil:live.smil/playlist.m3u8 (4 nights, dead:TimeoutError)",
     "Vallenato Internacional (720p) [Not 24/7] [VallenatoInternacional.us@SD] https://59a564764e2b6.streamlock.net/vallenato/vallenatom/playlist.m3u8 (58 nights, dead:URLError)",
     "Vantage Classic (720p) [VantageClassic.ee@HD] https://cdn-backup.lulzy.eu/vclassic_stream/index.m3u8 (58 nights, dead:URLError)",
@@ -1878,7 +1831,6 @@
     "Viasat History (Hungary) [ViasatHistory.hu@SD] http://193.33.39.108:9007/play/a00p (12 nights, dead:URLError)",
     "Viasat History (Turkiye) (720p) [ViasatHistory.tr@SD] https://nord.ayakkabiparti.lol/viasathistory/index.m3u8 (12 nights, dead:URLError)",
     "Viasat Kino (Ukraine) Bulgaria [ViasatKino.ua@Bulgaria] http://85.14.32.26:8800/udp/239.100.10.100:5000 (20 nights, dead:URLError)",
-    "Viasat Kino Comedy [ViasatKinoComedy.ua@SD] http://138.201.201.47/playlist.php?id=viasat_comedy (7 nights, dead:500)",
     "Viasat Nature (Hungary) [ViasatNature.hu@SD] http://193.33.39.108:9000/play/a05r (12 nights, dead:URLError)",
     "Viasat True Crime [ViasatTrueCrime.pl@HD] http://92.114.85.87:8010/play/a00a/index.m3u8 (11 nights, dead:URLError)",
     "Vida Nueva TV [VidaNuevaTV.cl@SD] https://mc.servidor.stream:19360/8240/8240.m3u8 (58 nights, dead:404)",
@@ -1969,40 +1921,7 @@
      ]
     }
    ],
-   "purged": [
-    "Belarus-5 HD (1080p) [Belarus5.by@HD] http://178.124.179.122:8080/BT5/index.m3u8",
-    "BR8 TV [BR8TV.br@SD] https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
-    "Canal do Inter (720p) [Not 24/7] [CanaldoInter.br@SD] https://video01.soultv.com.br/internacional/internacional/playlist.m3u8",
-    "Canal+ Action Europe Czechia [CanalPlusActionEurope.nl@Czechia] http://46.149.191.219:9106/play/a01g",
-    "DMAX (Germany) HD (576p) [DMAX.de@HD] https://wer.hopslan.com/dmaxX/index.m3u8",
-    "Gloob Web [Not 24/7] [GloobWeb.br@SD] https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8",
-    "Laboral TV (360p) [LaboralTV.br@SD] https://tv.laboralsst.com.br/hls/stream.m3u8",
-    "Okko Futbol (576p) [OkkoFutbol.ru@SD] http://178.124.179.122:8080/Setanta1/index.m3u8",
-    "Polsat 2 (1080p) [Polsat2.pl@SD] http://57.128.210.196:8080/208/index.m3u8",
-    "Retro Cartoon (720p) [RetroCartoon.br@SD] https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
-    "RTL Super HD (576p) [RTLSuper.de@HD] https://wer.hopslan.com/superX/index.m3u8",
-    "Rus (576p) [Rus.ru@SD] http://31.148.5.241/kanal_21/index.m3u8",
-    "Sporty TV [SportyTV.cz@SD] https://dash2.antik.sk/live/sporty_tv/index.m3u8",
-    "TV Camara 2 (1080p) [Not 24/7] [TVCamara2.br@SD] https://stream3.camara.gov.br/tv2/manifest.m3u8",
-    "TV Cidade de Petropolis (1080p) [Not 24/7] [TVCidadedePetropolis.br@SD] https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8",
-    "TV Difusora Leste (1080p) [TVDifusoraLeste.br@SD] https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8",
-    "TV Fronteira (480i) [TVFronteira.br@SD] https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8",
-    "TV Futuro (1080p) [TVFuturo.br@SD] https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
-    "TV Grao Para (720p) [TVGraoPara.br@SD] https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8",
-    "TV Liberdade (720p) [Not 24/7] [TVLiberdade.br@SD] https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8",
-    "TV Pantanal MS (360p) [Not 24/7] [TVPantanalMS.br@SD] https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
-    "TV Paraense (720p) [TVParaense.br@HD] https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
-    "TV Sim Cachoeiro (720p) [TVSimCachoeiro.br@SD] https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
-    "TV Sim Sao Mateus (720p) [TVSimSaoMateus.br@SD] https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
-    "TV Sol Comunidade (480p) [Not 24/7] [TVSolComunidade.br@SD] http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
-    "TV Sul de Minas (720p) [TVSuldeMinas.br@SD] https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
-    "TV Thathi (720p) [Not 24/7] [TVThathi.br@SD] https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8",
-    "TV UFG (720p) [Not 24/7] [TVUFG.br@SD] http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
-    "TV-3 Belarus (576p) [TV3.ru@Belarus] http://178.124.179.122:8080/TB-3/index.m3u8",
-    "TVC-Rio [TVCRio.br@SD] https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
-    "viju History (576p) [vijuHistory.ru@SD] http://178.124.179.122:8080/HistoryHD/index.m3u8",
-    "viju+ Sport (576p) [vijuPlusSport.ru@SD] http://31.148.5.241/Viasat_Sport/index.m3u8"
-   ],
+   "purged": [],
    "removed_upstream": [
     "1+1 Ukraina (1080p) [1Plus1Ukraina.ua@SD] http://stream.mcquack.net/219/index.m3u8",
     "2+2 (1080p) [2Plus2.ua@SD] http://stream.mcquack.net/173/index.m3u8",
@@ -2068,7 +1987,6 @@
     "BBC News Latin America (720p) [BBCNews.uk@LatinAmerica] http://138.121.15.230:9002/BBC-NEWS/index.m3u8",
     "BBC One London HD (720p) [BBCOne.uk@LondonHD] http://193.239.186.231/BBC1/index.m3u8",
     "BBC Three/CBBC (720p) [BBCThreeCBBC.uk@HD] http://193.46.58.239:8080/CBBCHD/index.m3u8",
-    "beIN Sports English 3 (576p) [beINSportsEnglish3.qa@SD] http://27.124.71.27/beIN_Sports_3/index.m3u8",
     "Benin TV Junior (720p) [BeninTVJunior.bj@SD] https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
     "Best of The Drew Barrymore Show (Sweden) [BestofTheDrewBarrymoreShow.se@SE] https://jmp2.uk/plu-630483153a21200007f1920f.m3u8",
     "Best of The Drew Barrymore Show (Sweden) DK [BestofTheDrewBarrymoreShow.se@DK] https://jmp2.uk/plu-62beb692cda2b10007d5fd76.m3u8",
@@ -2177,6 +2095,7 @@
     "Diva (1080i) [Diva.ro@HD] http://92.83.151.161:8808/play/a052/index.m3u8",
     "Doc Martin (Sweden) [DocMartin.se@SE] https://jmp2.uk/plu-62b1e5e77d15410007f798c6.m3u8",
     "DocuBox Polska [DocuBox.nl@Polska] https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758",
+    "Docurama (1080p) [Docurama.us@SD] https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
     "Dom kino International (576p) [Domkino.ru@International] https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv",
     "Dom kino Premium HD (1080p) [DomkinoPremium.ru@HD] https://fs.uplink.kz/dom_kino_premium/mono.m3u8?token=onlinetv",
     "Domashnie Zhivotnye (576p) [DomashnieZhivotnye.ru@SD] https://fs.uplink.kz/domashnie_zhivotnie/mono.m3u8?token=onlinetv",
@@ -2441,7 +2360,6 @@
     "Nickelodeon Asia [NickelodeonAsia.sg@SD] http://103.253.74.210:7070/stream/117/index.m3u8",
     "Nickelodeon CIS (1080p) [NickelodeonCIS.kz@SD] https://stream8.cinerama.uz/1500/playlist.m3u8",
     "Nicktoons CIS (1080p) [NicktoonsCIS.ru@SD] https://stream8.cinerama.uz/1502/playlist.m3u8",
-    "Nicktoons Scandinavia (1080p) [NicktoonsScandinavia.nl@SD] http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8",
     "Niki Junior (1080p) [NikiJunior.ua@SD] http://stream.mcquack.net/262/index.m3u8",
     "Niki Kids (1080p) [NikiKids.ua@SD] http://stream.mcquack.net/271/index.m3u8",
     "Novyi Channel (1080p) [NovyiChannel.ua@SD] http://stream.mcquack.net/157/index.m3u8",
@@ -2473,6 +2391,7 @@
     "Pimp My Ride [PimpMyRide.se@SE] https://jmp2.uk/plu-61c09a3894aa450007814aea.m3u8",
     "Pimp My Ride DK [PimpMyRide.se@DK] https://jmp2.uk/plu-61c091343bf4940007803e03.m3u8",
     "Pimp My Ride NO [PimpMyRide.se@NO] https://jmp2.uk/plu-61c1d6e1f5acaf0007f8381d.m3u8",
+    "Pleasant Programming (1080p) [PleasantProgramming.us@HD] https://hls.botflix.tv/pleasant-programming/index.m3u8",
     "Pluto TV Action (Sweden) [PlutoTVAction.se@SE] https://jmp2.uk/plu-61c0b0688a80a4000703fbcb.m3u8",
     "Pluto TV Action (Sweden) DK [PlutoTVAction.se@DK] https://jmp2.uk/plu-61c095861782bd000780e0ba.m3u8",
     "Pluto TV Action (Sweden) NO [PlutoTVAction.se@NO] https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8",
@@ -2648,6 +2567,7 @@
     "Sport (Uzbekistan) (1080p) [Sport.uz@SD] https://stream8.cinerama.uz/1004/tracks-v1a1/mono.m3u8",
     "Sport Extra HD [SportExtra.ro@HD] http://92.180.26.103/stream/93/index.m3u8",
     "Sport+ Qazaqstan (1080p) [SportPlusQazaqstan.kz@SD] https://fs.uplink.kz/sport+/mono.m3u8?token=onlinetv",
+    "Star Jalsha (1080p) [Geo-blocked] [StarJalsha.in@SD] http://cdn98.com/play/live.php?extension=ts&mac=00:1A:79:99:54:11&play_token=o1cczsG9wV&stream=225805",
     "Star Channel (Colombia) (1080p) [StarChannel.co@SD] http://190.61.47.54:8000/play/a035/index.m3u8",
     "Star Gold 2 HD (1080p) [StarGold2.in@HD] http://103.151.60.162:2122/play/a01v/index.m3u8?hls",
     "Star Kiran (576p) [StarKiran.in@SD] http://103.151.60.162:2122/play/a032/index.m3u8?hls",
@@ -2840,21 +2760,16 @@
     "AXN Poland (1080p) [AXNPoland.pl@SD] http://92.114.85.87:8015/play/a00f/index.m3u8",
     "AXN White (Poland) (576i) [AXNWhite.pl@SD] http://92.114.85.87:8014/play/a004/index.m3u8",
     "BBC Earth Turkiye [BBCEarth.uk@Turkiye] https://nord.ayakkabiparti.lol/bbc/index.m3u8",
-    "Belarus-5 HD (1080p) [Belarus5.by@HD] http://178.124.179.122:8080/BT5/index.m3u8",
-    "BR8 TV [BR8TV.br@SD] https://cdn.live.br1.jmvstream.com/w/LVW-11668/ngrp:LVW11668_wiJpjbMrks_all/playlist.m3u8",
+    "beIN Sports English 3 (576p) [beINSportsEnglish3.qa@SD] http://27.124.71.27/beIN_Sports_3/index.m3u8",
     "Canal 9 (Denmark) [Canal9.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1385797497",
-    "Canal do Inter (720p) [Not 24/7] [CanaldoInter.br@SD] https://video01.soultv.com.br/internacional/internacional/playlist.m3u8",
     "Canal Reus TV (720p) [CanalReusTV.es@SD] https://liveingesta318.cdnmedia.tv/canalreustvlive/smil:live.smil/playlist.m3u8",
     "Canal+ Action Europe Magyar [CanalPlusActionEurope.nl@Magyar] http://193.33.39.108:9016/play/a02n",
     "CANAL+ 360 (576i) [CANALPlus360.pl@SD] http://92.114.85.87:8019/play/a003/index.m3u8",
-    "Canal+ Action Europe Czechia [CanalPlusActionEurope.nl@Czechia] http://46.149.191.219:9106/play/a01g",
     "Canal+ Domo (576i) [CanalPlusDomo.pl@SD] http://92.114.85.87:8019/play/a008/index.m3u8",
     "Canal+ Golf [CanalPlusGolf.at@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
     "Canal+ Kuchnia (576i) [CanalPlusKuchnia.pl@SD] http://92.114.85.87:8019/play/a009/index.m3u8",
     "Capricho TV (720p) [Not 24/7] [CaprichoTV.ec@SD] https://video.compuwebecuador.com:3783/live/caprichotvlive.m3u8",
-    "Cartoon Network CEE [CartoonNetworkCEE.uk@Hungary] http://193.33.39.108:9007/play/a00l",
     "Cartoon Network (Japan) HD [CartoonNetwork.jp@HD] http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
-    "Cartoon Network CEE Poland [CartoonNetworkCEE.uk@Poland] http://92.114.85.87:8007/play/a009",
     "Cartoonito CEE [CartoonitoCEE.uk@SD] http://193.33.39.108:9019/play/a00t",
     "Cartoonito CEE Poland (1080p) [CartoonitoCEE.uk@Poland] http://92.114.85.87:8007/play/a008",
     "Cinemax 2 Central Europe [Cinemax2CentralEurope.hu@SD] http://193.33.39.108:9009/play/a024",
@@ -2863,8 +2778,6 @@
     "Cugat TV (1080p) [CugatTV.es@SD] https://liveingesta318.cdnmedia.tv/cugatcatlive/smil:rtmp01.smil/playlist.m3u8",
     "Discovery Channel (Denmark) [DiscoveryChannel.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3051100732",
     "Disney Channel Latin America Panregional HD (1080p) [DisneyChannelLatinAmerica.ar@PanregionalHD] http://138.59.227.20:8000/play/a06w/index.m3u8",
-    "DMAX (Germany) HD (576p) [DMAX.de@HD] https://wer.hopslan.com/dmaxX/index.m3u8",
-    "Docurama (1080p) [Docurama.us@SD] https://docurama-plex-ingest.cinedigm.com/playlist.m3u8",
     "El 9 TV (1080p) [El9TV.es@SD] https://liveingesta318.cdnmedia.tv/9tvlive/smil:live.smil/playlist.m3u8?DVR=",
     "Eleven Sports 1 [ElevenSports1.pl@SD] http://92.114.85.87:8002/play/a00e/index.m3u8",
     "Eleven Sports 2 (1080p) [ElevenSports2.pl@SD] http://92.114.85.87:8002/play/a00f/index.m3u8",
@@ -2878,14 +2791,11 @@
     "FILMBOX+ Festival Poland [FILMBOXPlusFestival.pl@Poland] http://92.114.85.87:8018/play/a009/index.m3u8",
     "Fokus TV [FokusTV.pl@SD] http://92.114.85.87:8018/play/a00i/index.m3u8",
     "FMTV [Not 24/7] [FMTV.uk@SD] https://s2.tvdatta.com:3307/hybrid/play.m3u8",
-    "Fox (Poland) (576i) [Fox.pl@SD] http://92.114.85.87:8015/play/a00a/index.m3u8",
-    "Gloob Web [Not 24/7] [GloobWeb.br@SD] https://vs20.live.opencaster.com/globiosat_73a904af/index.m3u8",
     "History (Poland) (576i) [History.pl@SD] http://92.114.85.87:8015/play/a00c/index.m3u8",
     "Investigation Discovery (Sweden) [InvestigationDiscovery.se@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4202971985",
     "Iqra Bangla (576p) [IqraBangla.uk@SD] https://tvsen3.aynaott.com/EuEy5mBW/index.m3u8",
     "Kanal 4 [Kanal4.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4207254686",
     "Kanal 5 (Denmark) [Kanal5.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1022014852",
-    "Laboral TV (360p) [LaboralTV.br@SD] https://tv.laboralsst.com.br/hls/stream.m3u8",
     "Mi Musica Reggaeton (1080p) [MiMusicaReggaeton.us@SD] http://181.78.12.119:16123/play/ch53/index.m3u8",
     "Nat Geo People (576i) [NatGeoPeople.pl@SD] http://92.114.85.87:8016/play/a003/index.m3u8",
     "National Geographic (Denmark) [NationalGeographic.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=31467150",
@@ -2895,24 +2805,17 @@
     "Nick Jr. (Poland) (576i) [NickJr.pl@SD] http://92.114.85.87:8013/play/a004/index.m3u8",
     "Nicktoons (Poland) (576i) [Nicktoons.pl@SD] http://92.114.85.87:8013/play/a008/index.m3u8",
     "Nowa TV (1080p) [NowaTV.pl@SD] http://92.114.85.87:8001/play/a013/index.m3u8",
-    "Okko Futbol (576p) [OkkoFutbol.ru@SD] http://178.124.179.122:8080/Setanta1/index.m3u8",
     "Olot TV (1080p) [OlotTV.es@SD] https://liveingesta118.cdnmedia.tv/olottvlive/smil:live.smil/playlist.m3u8?DVR=",
-    "Polsat 2 (1080p) [Polsat2.pl@SD] http://57.128.210.196:8080/208/index.m3u8",
     "Polsat Music (1080p) [PolsatMusic.pl@SD] http://92.114.85.87:8001/play/a00z/index.m3u8",
     "Polsat Rodzina HD [PolsatRodzina.pl@HD] http://92.114.85.87:8014/play/a00i/index.m3u8",
     "Polsat Seriale HD (1080i) [PolsatSeriale.pl@HD] http://92.114.85.87:8014/play/a00a/index.m3u8",
     "Polsat Viasat Explore [PolsatViasatExplore.pl@SD] http://92.114.85.87:8014/play/a00g/index.m3u8",
     "Polsat Viasat Nature [PolsatViasatNature.pl@SD] http://92.114.85.87:8016/play/a004/index.m3u8",
     "Ranchenato TV (1080p) [RanchenatoTV.co@SD] http://181.78.12.119:16123/play/ch15/index.m3u8",
-    "Retro Cartoon (720p) [RetroCartoon.br@SD] https://stmv1.video.brstream.com.br/retrotv/retrotv/chunklist_w1069200121.m3u8",
     "Romance TV (576i) [RomanceTV.pl@SD] http://92.114.85.87:8009/play/a00a/index.m3u8",
-    "RTL Super HD (576p) [RTLSuper.de@HD] https://wer.hopslan.com/superX/index.m3u8",
     "RTV El Vendrell (1080p) [RTVElVendrell.es@SD] https://liveingesta318.cdnmedia.tv/tvvendrelllive/smil:live.smil/playlist.m3u8",
-    "Rus (576p) [Rus.ru@SD] http://31.148.5.241/kanal_21/index.m3u8",
     "Sci Fi (Poland) (1080p) [SciFi.pl@SD] http://92.114.85.87:8003/play/a007/index.m3u8",
     "Sky Sports Football [SkySportsFootball.uk@SD] https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-    "Sporty TV [SportyTV.cz@SD] https://dash2.antik.sk/live/sporty_tv/index.m3u8",
-    "Star Jalsha (1080p) [Geo-blocked] [StarJalsha.in@SD] http://cdn98.com/play/live.php?extension=ts&mac=00:1A:79:99:54:11&play_token=o1cczsG9wV&stream=225805",
     "Stars TV (1080p) [StarsTV.pl@SD] http://92.114.85.87:8001/play/a00o/index.m3u8",
     "Stopklatka TV [StopklatkaTV.pl@SD] http://92.114.85.87:8018/play/a004/index.m3u8",
     "Sundance TV (576i) [SundanceTV.pl@SD] http://92.114.85.87:8003/play/a004/index.m3u8",
@@ -2932,36 +2835,17 @@
     "TV3 (Denmark) [TV3.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646",
     "TV3+ [TV3Plus.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=3897746736",
     "TV Bergueda (1080p) [TVBergueda.es@SD] https://liveingesta318.cdnmedia.tv/berguedatvlive/smil:migracion.smil/playlist.m3u8?DVR=",
-    "TV Camara 2 (1080p) [Not 24/7] [TVCamara2.br@SD] https://stream3.camara.gov.br/tv2/manifest.m3u8",
-    "TV Cidade de Petropolis (1080p) [Not 24/7] [TVCidadedePetropolis.br@SD] https://video01.kshost.com.br:4443/inside2133/inside2133/playlist.m3u8",
-    "TV Difusora Leste (1080p) [TVDifusoraLeste.br@SD] https://stream.amsolution.net.br:8443/live/60d0a8ea6b884/index.m3u8",
-    "TV Fronteira (480i) [TVFronteira.br@SD] https://tvfronteira.brasilstream.com.br/hls/tvfronteira/index.m3u8",
-    "TV Futuro (1080p) [TVFuturo.br@SD] https://tv02.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8",
-    "TV Grao Para (720p) [TVGraoPara.br@SD] https://video01.kshost.com.br:4443/moises3834/moises3834/playlist.m3u8",
-    "TV Liberdade (720p) [Not 24/7] [TVLiberdade.br@SD] https://srv1.paineldevideo.com/liberdaderadioetv/liberdaderadioetv/playlist.m3u8",
     "TV Litoral RN (720p) [TVLitoralRN.br@SD] https://5ad482a77183d.streamlock.net/tvnordesteegmail.com/tvnordesteegmail.com/playlist.m3u8",
-    "TV Pantanal MS (360p) [Not 24/7] [TVPantanalMS.br@SD] https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8",
-    "TV Paraense (720p) [TVParaense.br@HD] https://video09.logicahost.com.br/tvparaense/tvparaense/playlist.m3u",
     "TV Republika [TVRepublika.pl@SD] http://92.114.85.87:8018/play/a008/index.m3u8",
     "TV Ripolles (1080p) [TVRipolles.es@SD] https://liveingesta318.cdnmedia.tv/tvripolleslive/smil:live.smil/playlist.m3u8?DVR=",
-    "TV Sim Cachoeiro (720p) [TVSimCachoeiro.br@SD] https://5cf4a2c2512a2.streamlock.net/8104/8104/playlist.m3u8",
-    "TV Sim Sao Mateus (720p) [TVSimSaoMateus.br@SD] https://5cf4a2c2512a2.streamlock.net/8236/8236/playlist.m3u8",
-    "TV Sol Comunidade (480p) [Not 24/7] [TVSolComunidade.br@SD] http://streaming03.zas.media:1935/tvsol/tvsol/playlist.m3u8",
-    "TV Sul de Minas (720p) [TVSuldeMinas.br@SD] https://5cf4a2c2512a2.streamlock.net/tvsuldeminas/tvsuldeminas/playlist.m3u8",
-    "TV Thathi (720p) [Not 24/7] [TVThathi.br@SD] https://cdn-grupo-10049.ciclano.io:1443/grupo-10049/grupo-10049/playlist.m3u8",
-    "TV UFG (720p) [Not 24/7] [TVUFG.br@SD] http://flash.softhost.com.br:1935/ufg/tvufgweb/playlist.m3u8",
-    "TV-3 Belarus (576p) [TV3.ru@Belarus] http://178.124.179.122:8080/TB-3/index.m3u8",
     "TVC (Poland) [TVC.pl@SD] http://92.114.85.87:8010/play/a00m/index.m3u8",
     "TVC Super [TVCSuper.pl@SD] http://92.114.85.87:8010/play/a00n/index.m3u8",
-    "TVC-Rio [TVCRio.br@SD] https://video05.logicahost.com.br/comunitariario/comunitariario/playlist.m3u8",
     "TVP Kultura (1080p) [TVPKultura.pl@SD] http://92.114.85.87:8006/play/a007/index.m3u8",
     "TVP Seriale (1080p) [TVPSeriale.pl@SD] http://92.114.85.87:8019/play/a00a/index.m3u8",
     "TVS (Poland) [TVS.pl@SD] http://92.114.85.87:8010/play/a00e/index.m3u8",
     "Valles Visio (1080p) [VallesVisio.es@SD] https://liveingesta318.cdnmedia.tv/vallesvisiotvlive/smil:live.smil/playlist.m3u8",
     "Viasat History (Turkiye) (720p) [ViasatHistory.tr@SD] https://nord.ayakkabiparti.lol/viasathistory/index.m3u8",
     "Viasat True Crime [ViasatTrueCrime.pl@HD] http://92.114.85.87:8010/play/a00a/index.m3u8",
-    "viju History (576p) [vijuHistory.ru@SD] http://178.124.179.122:8080/HistoryHD/index.m3u8",
-    "viju+ Sport (576p) [vijuPlusSport.ru@SD] http://31.148.5.241/Viasat_Sport/index.m3u8",
     "VOX Music TV (1080p) [VOXMusicTV.pl@SD] http://92.114.85.87:8016/play/a00a/index.m3u8",
     "Wydarzenia 24 (576i) [Wydarzenia24.pl@SD] http://92.114.85.87:8016/play/a007/index.m3u8",
     "Cartoon Network (Italy) HD [CartoonNetwork.it@HD] https://bin.webhookrelay.com/v1/webhooks/c804ab58-63c4-427d-bd2e-4d774eb34073",
@@ -2971,739 +2855,342 @@
     {
      "changes": {
       "attrs": [
-       " tvg-id=\"AE.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png\" http-referrer=\"https://tvnow.st\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246\"",
-       " tvg-id=\"AE.us@East\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png\""
+       " tvg-id=\"Bravo.us@East\" tvg-logo=\"https://i.imgur.com/JmTIRLF.png\"",
+       " tvg-id=\"Bravo.ca@SD\" tvg-logo=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png\""
       ],
-      "extra": [
-       "('#EXTVLCOPT:http-referrer=https://tvnow.st', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246')",
-       "()"
-      ],
-      "url": [
-       "https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8"
+      "name": [
+       "Bravo (1080p)",
+       "Bravo (Canada) (1080p)"
       ]
      },
-     "channel": "A&E (1080p) [AE.us@East] https://cache0.wonvt.st/live/0c4r73315dt0we0fitn3j/master.m3u8"
+     "channel": "Bravo (1080p) [Bravo.us@East] http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
+    },
+    {
+     "changes": {
+      "url": [
+       "http://193.33.39.108:9007/play/a00l",
+       "http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8"
+      ]
+     },
+     "channel": "Cartoon Network CEE [CartoonNetworkCEE.uk@Hungary] http://193.33.39.108:9007/play/a00l"
     },
     {
      "changes": {
       "name": [
-       "AMC Europe Spain (720p)",
-       "AMC Europe Spain (1080p)"
+       "Cartoon Network CEE Poland",
+       "Cartoon Network CEE Poland (720p)"
       ],
       "url": [
-       "http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
+       "http://92.114.85.87:8007/play/a009",
+       "http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8"
       ]
      },
-     "channel": "AMC Europe Spain (720p) [AMCEurope.uk@Spain] http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8"
+     "channel": "Cartoon Network CEE Poland [CartoonNetworkCEE.uk@Poland] http://92.114.85.87:8007/play/a009"
     },
     {
      "changes": {
       "name": [
-       "Antena Stars",
-       "Antena Stars (576i)"
+       "Fox (Poland) (576i)",
+       "Fox (Poland)"
       ],
       "url": [
-       "https://live4dai.antenaplay.ro/live2_sdi07/live2_sdi07_600k.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/antena_stars/index.m3u8"
+       "http://92.114.85.87:8015/play/a00a/index.m3u8",
+       "http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8"
       ]
      },
-     "channel": "Antena Stars [AntenaStars.ro@SD] https://live4dai.antenaplay.ro/live2_sdi07/live2_sdi07_600k.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"ArirangTV.kr@SD\" tvg-logo=\"https://i.imgur.com/Asu5pE9.png\"",
-       " tvg-id=\"ArirangTV.kr@World\" tvg-logo=\"https://i.imgur.com/Asu5pE9.png\""
-      ]
-     },
-     "channel": "Arirang TV (1080p) [ArirangTV.kr@SD] http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"ArirangUN.kr@SD\" tvg-logo=\"https://i.imgur.com/Jdy3WNm.png\"",
-       " tvg-id=\"ArirangTV.kr@UN\" tvg-logo=\"https://i.imgur.com/Asu5pE9.png\""
-      ],
-      "groups": [
-       "('News',)",
-       "('General',)"
-      ],
-      "name": [
-       "Arirang UN (1080p)",
-       "Arirang TV UN (1080p)"
-      ]
-     },
-     "channel": "Arirang UN (1080p) [ArirangUN.kr@SD] https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8"
-      ]
-     },
-     "channel": "Bahia TV (1080p) [BahiaTV.dz@SD] http://edge01.cdn.omxx.net/live/ar/dz/xx/bahia/index.m3u8"
+     "channel": "Fox (Poland) (576i) [Fox.pl@SD] http://92.114.85.87:8015/play/a00a/index.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Bravo (720p)",
-       "Bravo (1080p)"
-      ],
-      "url": [
-       "http://41.205.93.154/BRAVO/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8"
+       "Fox (1080p)",
+       "Fox (United States) (1080p)"
       ]
      },
-     "channel": "Bravo (720p) [Bravo.us@East] http://41.205.93.154/BRAVO/index.m3u8"
+     "channel": "Fox (1080p) [Fox.us@East] http://23.237.104.27:8080/USA_FOX/index.m3u8"
     },
     {
      "changes": {
       "name": [
-       "CBeebies (United Kingdom) (720p) [Geo-blocked]",
-       "CBeebies (720p) [Geo-blocked]"
+       "Fox KBSI (720p) [Not 24/7]",
+       "Fox (United States) KBSI (720p) [Not 24/7]"
       ]
      },
-     "channel": "CBeebies (United Kingdom) (720p) [Geo-blocked] [CBeebies.uk@SD] https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbeebies_hd/iptv_hd_abr_v1.mpd"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"Channel5.ru@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png\"",
-       " tvg-id=\"Channel5.ru@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/5-tv_logo_%282023%29.svg/960px-5-tv_logo_%282023%29.svg.png\" http-referrer=\"https://televizor24tochka.ru/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36')"
-      ],
-      "url": [
-       "http://31.148.5.241/kanal_5/index.m3u8",
-       "https://streaming.televizor-24-tochka.ru/live/8.m3u8"
-      ]
-     },
-     "channel": "Channel 5 (Russia) (576p) [Channel5.ru@SD] http://31.148.5.241/kanal_5/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://flussonic.linkintel.ru/che/index.m3u8",
-       "http://31.148.48.15/Che/index.m3u8"
-      ]
-     },
-     "channel": "Che! (576p) [Che.ru@SD] http://flussonic.linkintel.ru/che/index.m3u8"
+     "channel": "Fox KBSI (720p) [Not 24/7] [Fox.us@KBSI] https://live.field59.com/kbsi/kbsi1/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Cinema (Russia) (576p)",
-       "Cinema (Russia)"
-      ],
-      "url": [
-       "http://flussonic.linkintel.ru/cinema/index.m3u8",
-       "http://catchup.videoline.ru/cinema/playlist.m3u8"
+       "Fox KCPQ (1080p)",
+       "Fox (United States) KCPQ (1080p)"
       ]
      },
-     "channel": "Cinema (Russia) (576p) [Cinema.ru@SD] http://flussonic.linkintel.ru/cinema/index.m3u8"
+     "channel": "Fox KCPQ (1080p) [Fox.us@KCPQ] https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Digi Sport 1 HD (1080p)",
-       "Digi Sport 1 HD (1080i)"
-      ],
-      "url": [
-       "http://92.83.151.161:8808/play/a041/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8"
+       "Fox KDFW (1080p)",
+       "Fox (United States) KDFW (1080p)"
       ]
      },
-     "channel": "Digi Sport 1 HD (1080p) [DigiSport1.ro@HD] http://92.83.151.161:8808/play/a041/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
-      ]
-     },
-     "channel": "Digi Sport 3 (576i) [DigiSport3.ro@SD] https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://92.83.151.161:8808/play/a04d/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8"
-      ]
-     },
-     "channel": "Digi Sport 4 (1080i) [DigiSport4.ro@SD] http://92.83.151.161:8808/play/a04d/index.m3u8"
+     "channel": "Fox KDFW (1080p) [Fox.us@KDFW] https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Disney Channel (France)",
-       "Disney Channel (France) (720p)"
-      ],
-      "url": [
-       "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
-       "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8"
+       "Fox KMSP-TV (1080p) [Geo-blocked]",
+       "Fox (United States) KMSP-TV (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "Disney Channel (France) [DisneyChannel.fr@SD] https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"Domashniy.ru@SD\" tvg-logo=\"https://i.imgur.com/WaLwOyt.jpeg\"",
-       " tvg-id=\"Domashniy.ru@SD\" tvg-logo=\"https://i.imgur.com/WaLwOyt.jpeg\" http-referrer=\"https://televizor24tochka.ru/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36')"
-      ],
-      "url": [
-       "http://31.148.5.241/kanal_14/index.m3u8",
-       "https://streaming.televizor-24-tochka.ru/live/17.m3u8"
-      ]
-     },
-     "channel": "Domashniy (576p) [Domashniy.ru@SD] http://31.148.5.241/kanal_14/index.m3u8"
+     "channel": "Fox KMSP-TV (1080p) [Geo-blocked] [Fox.us@KMSPTV] https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Energy (1080p)",
-       "Energy (Iran) (1080p)"
+       "Fox KRIV (1080p)",
+       "Fox (United States) KRIV (1080p)"
       ]
      },
-     "channel": "Energy (1080p) [Energy.ir@SD] https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\"",
-       " tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18',)"
-      ],
-      "name": [
-       "ESPN 5 Latin America (1080p)",
-       "ESPN 5 Latin America (720p)"
-      ],
-      "url": [
-       "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
-       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8"
-      ]
-     },
-     "channel": "ESPN 5 Latin America (1080p) [ESPN5LatinAmerica.us@South] https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://92.114.85.87:8008/play/a007/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_action/index.m3u8"
-      ]
-     },
-     "channel": "FILMBOX+ Action (720p) [FILMBOXPlusAction.pl@HD] http://92.114.85.87:8008/play/a007/index.m3u8"
+     "channel": "Fox KRIV (1080p) [Fox.us@KRIV] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "FILMBOX+ Comedy (720p)",
-       "FILMBOX+ Comedy"
-      ],
-      "url": [
-       "http://92.114.85.87:8008/play/a009/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_family/index.m3u8"
+       "Fox KSAZ-TV (1080p)",
+       "Fox (United States) KSAZ-TV (1080p)"
       ]
      },
-     "channel": "FILMBOX+ Comedy (720p) [FILMBOXPlusComedy.pl@Poland] http://92.114.85.87:8008/play/a009/index.m3u8"
+     "channel": "Fox KSAZ-TV (1080p) [Fox.us@KSAZTV] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "FILMBOX+ Emotion (720p)",
-       "FILMBOX+ Emotion"
-      ],
-      "url": [
-       "http://92.114.85.87:8008/play/a008/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/pl/pl/unit/filmbox_extra/index.m3u8"
+       "Fox KSTU (1080p)",
+       "Fox (United States) KSTU (1080p)"
       ]
      },
-     "channel": "FILMBOX+ Emotion (720p) [FILMBOXPlusEmotion.pl@Poland] http://92.114.85.87:8008/play/a008/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"Freeform.us@East\" tvg-logo=\"https://i.ibb.co/qYtLJt8Q/IMG-2280.png\"",
-       " tvg-id=\"Freeform.us@West\" tvg-logo=\"https://i.ibb.co/qYtLJt8Q/IMG-2280.png\""
-      ],
-      "name": [
-       "Freeform (480p)",
-       "Freeform West (480p)"
-      ]
-     },
-     "channel": "Freeform (480p) [Freeform.us@East] http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_16/index.m3u8",
-       "https://vod.tuva.ru/friday/index.m3u8"
-      ]
-     },
-     "channel": "Friday! (576p) [Friday.ru@SD] http://31.148.5.241/kanal_16/index.m3u8"
+     "channel": "Fox KSTU (1080p) [Fox.us@KSTU] https://amg01438-amg01438c10-vizio-us-10896.playouts.now.amagi.tv/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Game Show Network (720p) [Not 24/7]",
-       "Game Show Network (1080p)"
-      ],
-      "url": [
-       "https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8"
+       "Fox KTBC (1080p)",
+       "Fox (United States) KTBC (1080p)"
       ]
      },
-     "channel": "Game Show Network (720p) [Not 24/7] [GameShowNetwork.us@East] https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"GODTV.uk@SD\" tvg-logo=\"https://i.imgur.com/hW4g2oe.png\"",
-       " tvg-id=\"GODTV.uk@Asia\" tvg-logo=\"https://i.imgur.com/hW4g2oe.png\""
-      ],
-      "name": [
-       "GOD TV (576p)",
-       "GOD TV Asia (576p)"
-      ]
-     },
-     "channel": "GOD TV (576p) [GODTV.uk@SD] https://cdn.pishow.tv/ott/live/1391/master.m3u8"
+     "channel": "Fox KTBC (1080p) [Fox.us@KTBC] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ktbc-lgus/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Golf Channel (United States) (576p)",
-       "Golf Channel (United States) (1080p)"
-      ],
-      "url": [
-       "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8"
+       "Fox KTTV (1080p)",
+       "Fox (United States) KTTV (1080p)"
       ]
      },
-     "channel": "Golf Channel (United States) (576p) [GolfChannel.us@SD] https://tvsen6.aynaott.com/golfchannel/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8",
-       "https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8"
-      ]
-     },
-     "channel": "GREAT! movies (1080p) [GREATmovies.uk@UK] https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8",
-       "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8"
-      ]
-     },
-     "channel": "GREAT! romance (1080p) [GREATromance.uk@UK] https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://flussonic.linkintel.ru/gulli_girl/index.m3u8",
-       "https://live-3.otcnet.ru/GulliGirl/index.m3u8"
-      ]
-     },
-     "channel": "Gulli Girl (576p) [GulliGirl.ru@SD] http://flussonic.linkintel.ru/gulli_girl/index.m3u8"
+     "channel": "Fox KTTV (1080p) [Fox.us@KTTV] https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/amg00488-foxdigital-fox11losangeleskttv-vizious/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "JimJam Europe (720p)",
-       "JimJam Europe (720p) [Geo-blocked]"
+       "Fox KVVU-TV (1080p) [Geo-blocked]",
+       "Fox (United States) KVVU-TV (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "JimJam Europe (720p) [JimJamEurope.uk@SD] http://212.5.144.156:8080/jimjam/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://178.124.179.122:8080/KVN-TV/index.m3u8",
-       "https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv"
-      ]
-     },
-     "channel": "KVN TV (576p) [KVNTV.ru@SD] http://178.124.179.122:8080/KVN-TV/index.m3u8"
+     "channel": "Fox KVVU-TV (1080p) [Geo-blocked] [Fox.us@KVVUTV] https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Local Now (720p) [Geo-blocked]",
-       "Local Now"
-      ],
-      "url": [
-       "https://localnow-vizio.amagi.tv/playlist.m3u8",
-       "https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8"
+       "Fox WAGA-TV (1080p)",
+       "Fox (United States) WAGA-TV (1080p)"
       ]
      },
-     "channel": "Local Now (720p) [Geo-blocked] [LocalNow.us@SD] https://localnow-vizio.amagi.tv/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://flussonic.linkintel.ru/mama/index.m3u8",
-       "http://31.148.48.15/Mama/index.m3u8"
-      ]
-     },
-     "channel": "Mama (576p) [Mama.ru@SD] http://flussonic.linkintel.ru/mama/index.m3u8"
+     "channel": "Fox WAGA-TV (1080p) [Fox.us@WAGATV] https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Match! Ultra (1080p)",
-       "Match! Ultra (576p)"
-      ],
-      "url": [
-       "http://31.148.5.241/kanal_3/index.m3u8",
-       "http://45.132.87.69:8080/match/index.m3u8"
+       "Fox WALA-TV (1080p) [Geo-blocked]",
+       "Fox (United States) WALA-TV (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "Match! Ultra (1080p) [MatchUltra.ru@4K] http://31.148.5.241/kanal_3/index.m3u8"
+     "channel": "Fox WALA-TV (1080p) [Geo-blocked] [Fox.us@WALATV] https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "MeTV (720p)",
-       "MeTV"
-      ],
-      "url": [
-       "https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8",
-       "https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8"
+       "Fox WBRC (1080p) [Geo-blocked]",
+       "Fox (United States) WBRC (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "MeTV (720p) [MeTV.us@SD] https://82934cf9c8696bd2.mediapackage.us-east-1.amazonaws.com/out/v1/23685237ffbb4047a8143ac2166ead44/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://moonbug-rokuus.amagi.tv/playlist.m3u8",
-       "http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8"
-      ]
-     },
-     "channel": "Moonbug Kids (1080p) [MoonbugKids.uk@SD] https://moonbug-rokuus.amagi.tv/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_20/index.m3u8",
-       "http://46.32.176.50/muztv/index.m3u8"
-      ]
-     },
-     "channel": "Muz-TV (576p) [MuzTV.ru@SD] http://31.148.5.241/kanal_20/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://nhl-firetv.amagi.tv/playlist.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8"
-      ]
-     },
-     "channel": "NHL Network (1080p) [NHLNetwork.us@SD] https://nhl-firetv.amagi.tv/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://x1colegal.com/hls/stream.m3u8",
-       "https://x1co.com.br/hls/stream.m3u8"
-      ]
-     },
-     "channel": "NickOnline HD (720p) [NickOnline.br@HD] https://x1colegal.com/hls/stream.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_4/index.m3u8",
-       "http://176.118.197.101/NTV/index.m3u8"
-      ]
-     },
-     "channel": "NTV (Russia) (576p) [NTV.ru@SD] http://31.148.5.241/kanal_4/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://flussonic.linkintel.ru/ntv/index.m3u8",
-       "https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?e=2077050299&s=HSWg81JrQ3OqmwuWkEIDAQ&scheme=https"
-      ]
-     },
-     "channel": "NTV (Russia) HD (1080p) [NTV.ru@HD] http://flussonic.linkintel.ru/ntv/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_9/index.m3u8",
-       "http://31.148.48.15/OTR/index.m3u8"
-      ]
-     },
-     "channel": "OTR (576p) [OTR.ru@SD] http://31.148.5.241/kanal_9/index.m3u8"
+     "channel": "Fox WBRC (1080p) [Geo-blocked] [Fox.us@WBRC] https://amg00312-amg00312c32-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c32-amgplt0022/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Prima TV (Romania) HD",
-       "Prima TV (Romania) HD (1080i)"
-      ],
-      "url": [
-       "http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6995/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8"
+       "Fox WDRB (1080p)",
+       "Fox (United States) WDRB (1080p)"
       ]
      },
-     "channel": "Prima TV (Romania) HD [PrimaTV.ro@HD] http://eb4b8dcf.kablakaka.ru/iptv/AE8BY6FHF5ZGAG/6995/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_11/index.m3u8",
-       "http://31.148.48.15/REN-TV/index.m3u8"
-      ]
-     },
-     "channel": "REN TV (576p) [RENTV.ru@SD] http://31.148.5.241/kanal_11/index.m3u8"
+     "channel": "Fox WDRB (1080p) [Fox.us@WDRB] https://amg00312-amg00312c33-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c33-amgplt0022/playlist.m3u8"
     },
     {
      "changes": {
       "name": [
-       "Roya TV (Iran) (720p)",
-       "Roya TV (720p)"
+       "Fox West (720p)",
+       "Fox (United States) West (720p)"
       ]
      },
-     "channel": "Roya TV (Iran) (720p) [RoyaTV.ir@SD] https://ncdn.telewebion.ir/iribu/live/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"RTLup.de@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png\"",
-       " tvg-id=\"RTLup.de@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/RTLup_Logo_2021.svg/960px-RTLup_Logo_2021.svg.png\" http-referrer=\"https://w1.hopslan.com\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-referrer=https://w1.hopslan.com', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36')"
-      ],
-      "url": [
-       "https://wer.hopslan.com/2/index.m3u8",
-       "https://w1.hopslan.com/RTLup0/tracks-v1a1/mono.m3u8"
-      ]
-     },
-     "channel": "RTLup (576p) [RTLup.de@SD] https://wer.hopslan.com/2/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"RussiaK.ru@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png\"",
-       " tvg-id=\"RussiaK.ru@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/960px-Russia-Cultura.svg.png\" http-referrer=\"https://televizor24tochka.ru/\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-referrer=https://televizor24tochka.ru/', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36')"
-      ],
-      "url": [
-       "http://31.148.5.241/kanal_6/index.m3u8",
-       "https://streaming.televizor-24-tochka.ru/live/9.m3u8"
-      ]
-     },
-     "channel": "Russia-K (576p) [RussiaK.ru@SD] http://31.148.5.241/kanal_6/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"SkyCinemaComedy.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sky_Cinema_Comedy_-_Logo_2021.svg/960px-Sky_Cinema_Comedy_-_Logo_2021.svg.png\"",
-       " tvg-id=\"SkyCinemaComedy.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/c/cc/Sky_Cinema_Comedy_-_2021_logo.svg\""
-      ]
-     },
-     "channel": "Sky Cinema Comedy (1080p) [SkyCinemaComedy.it@SD] http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-comedy/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"SkyCinemaDrama.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Sky_Cinema_Drama_-_Logo_2021.svg/960px-Sky_Cinema_Drama_-_Logo_2021.svg.png\"",
-       " tvg-id=\"SkyCinemaDrama.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/1/14/Sky_Cinema_Drama_-_2021_logo.svg\""
-      ]
-     },
-     "channel": "Sky Cinema Drama (1080p) [SkyCinemaDrama.it@SD] http://edge02.cdn.omxx.net/live/it/it/unit/sky-cinema-drama/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"SkyInvestigation.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png\"",
-       " tvg-id=\"SkyInvestigation.it@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg\""
-      ]
-     },
-     "channel": "Sky Investigation (1080p) [Not 24/7] [SkyInvestigation.it@SD] http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_12/index.m3u8",
-       "https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8"
-      ]
-     },
-     "channel": "Spas (576p) [Spas.ru@SD] http://31.148.5.241/kanal_12/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://178.124.179.122:8080/SportTV/mpegts",
-       "http://media1.skifnet.by/sporttv/index.m3u8"
-      ]
-     },
-     "channel": "Sport TV (1080p) [SportTV.by@SD] http://178.124.179.122:8080/SportTV/mpegts"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_13/index.m3u8",
-       "http://176.118.197.101/CTC/index.m3u8"
-      ]
-     },
-     "channel": "STS (576p) [STS.ru@SD] http://31.148.5.241/kanal_13/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"TheFilipinoChannelMiddleEast.us@SD\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\"",
-       " tvg-id=\"TheFilipinoChannel.ph@APACEMEA\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png\""
-      ],
-      "name": [
-       "The Filipino Channel Middle East (1080p)",
-       "The Filipino Channel (1080p)"
-      ]
-     },
-     "channel": "The Filipino Channel Middle East (1080p) [TheFilipinoChannelMiddleEast.us@SD] http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://flussonic.linkintel.ru/tiji/index.m3u8",
-       "https://live-3.otcnet.ru/Tiji/index.m3u8"
-      ]
-     },
-     "channel": "TiJi (Russia) (576p) [TiJi.ru@SD] http://flussonic.linkintel.ru/tiji/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8",
-       "https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-rakutenuk/cb7d3e4f7b726f8c9999376cd9f547f3d1006681563ad7316cad5e9420c91853d7b9f7c0e74feb690dbd7ba33e40340d0136d41cc07c11dfa32bfb086a384837c293a20287dd4755a2a55e793acc190e39ee0f15ce24562999fb0c52d468e137555aa82e6b553982f25bad7752c5810a8a6f5fd2ef88376635455e9a5943e5b24aa0ade75a44df64a9ac14489c2f58e68314c8c915ee84dc469745d722f247999aa482db16888cab43f803f10b1a4c3078988d709dce62bfdee82f53d8227a431a04b5a696b3186ad6450e08fafbcef267f942cbc470d13064ec549e1fd136df3af071cd8e4fa4be84db475730a7c164753eb0e0d2ef915624b864a1ea83af72788ac913794af66ed730393d9cfcdf1b96b167fcc672d3e23c456f99c211cbc9e5d2b6e7df10e64fbac6f08b025242621d079462b59369cf21af1ec2aa42780e1d1ed8f03bc582ca613467598f835beb1f16ada9e8e9be5f61b80a715bec73e656047ec731780e81479b8f3736f54c7884312ec44a21967dffb722e1a2d5f13932b1aca1289b3ab8ed5288b668d16c384a3da1e63a60464373c4eb68190f75c24be3c6cbe6727b648695c8f09a125276381341338af2f74f889acf3b1829d4412a12187a7d8405dd7ccb05474e3adf44afc6667581151e29e3b1365e5f539bc9ba84f5bfa023b376c1cafb3637611909cb32013551d0b9834df8365f41795c940a634caf0e5f5198f3a381b0a14c9fc636c050631070fae007480d2035094ecdc23b840db1c745f4cd9d0f95a2d943118771fa07479b9d8a39febf8493185bc6fd064f3deab957c4773ef813d13d81d175e7bd5a0219303221a8e973da719cedb3e471e346c24e076dd57cbe8aeab0d3594fe290584155633146260526767dd2bdd4601344e9b231943b8c8f45bb4d50697b2db283044db9f87818a3216770a0d2bfe1dfda0f11d36be665c86706995a042af3c334e6d9c89997866b473fcca5ae5e84b59191c9a4a34c191d652392d550472d9d4c9e8d03f2921c6cffb689f0d46a9b709046d1f5b521e972b2cab71bba9593eaed39005b580d6ea39d8a15dfaf3542bf6bc9722e179299e1fa718967de6dc2887ed18b3e3dbe394f53f0f8eb03e92899c41b0fc9a4677fd25513e0c1de073de9058429035cd0ecb7363cece22ec76cbc94d5386daf1e19c5667f408d32c3a69e484ec09d322170cc2a49a55a87dbeb447a27ada651032108383f58e06c4f09e1075b9d4ba1c5e5b66301af20ab2c1e96708ee074838329c7d1f5d2fefc1d448ed63f37d02ec6289801e7f8a6da1a8672508b63b23b6583fef9dfe9cdee96eefc3f7817bf65b828df54bbef80b057272b58fb2d1a6b0add3ee22a0072b5e574eb866e45a7d9dc35e2277164093511ea3898b730696002a8c75cbcfe4369486b11c9e227963295642aa57e569f3b4e3b2e267b6083b1ec3ad920db5690c57821e2a4968307c68d1effae81cf9f6803e373076f69b894aea0f16032ddb5abb0044da0ca449431543e0aa0fb836618e3e42301d987ac559a9d528e39172b4ef3a98f13ee5ea313cb7e7efb1af0de6c4cecac3d151aa41eb7ec526087079970759616fd0d7eda126a534a39b87ac769146c5b8917e7f7ae5228019600d40f1246dadde98a983d5e1c01531119617d12db4832a26b4321f55761f99099c29f859e1d1131e35db3db838b4a498386a499875db2d787fce6b7011d1aad370a1ff20e409172cb1815d2b252bd78869297865f07ba8275a03f85e655767210e98b316b192c68938740c15624de0dffda8af0c46ac3cdf237306e7e770a42d36f866463460de97dbec4193cf4ff9e6b0ad08ff2a3e4cfb38553e2a0f2509a9a446ad5fab530f0ebb436f55d0655850b571607b9b0505b39cc20a9ebd7e94303a22e954d582dece7fd3bb1b7147e539661b460ab772f53856e0168710b8bc55d8adcc55a7a2515490cedd4638a5e08a5742301c093438adf8f06c10090c0afff406a1c7134f87436233582496c5105fcb9f2c31c3be406f02b65a6d9b99e1a54698a9b58959d3e748194b800c871ec75ef72ff2c461c7dc7777d719d3e240a2d7b2018a94921e59aa6ecb4348c2dfc7b4cc800a57d37ba92021b82df7d8e7d7d539fd21441af67a13fa6998850e6786ee58eebcc0a/27/1920x1080_5903040/index.m3u8"
-      ]
-     },
-     "channel": "Tiny Pop (1080p) [TinyPop.uk@SD] https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_19/index.m3u8",
-       "http://176.118.197.101/THT/index.m3u8"
-      ]
-     },
-     "channel": "TNT (Russia) (576p) [TNT.ru@SD] http://31.148.5.241/kanal_19/index.m3u8"
+     "channel": "Fox West (720p) [Fox.us@West] http://stream.cammonitorplus.net/1799/index.m3u8"
     },
     {
      "changes": {
       "name": [
-       "truTV (720p) [Geo-blocked]",
-       "truTV (1080p)"
-      ],
-      "url": [
-       "https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8"
+       "Fox WFTX-TV (720p)",
+       "Fox (United States) WFTX-TV (720p)"
       ]
      },
-     "channel": "truTV (720p) [Geo-blocked] [truTV.us@East] https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_10/index.m3u8",
-       "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv"
-      ]
-     },
-     "channel": "TV Centr (576p) [TVCentr.ru@SD] http://31.148.5.241/kanal_10/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://31.148.5.241/kanal_15/index.m3u8",
-       "http://176.118.197.101/TB3/index.m3u8"
-      ]
-     },
-     "channel": "TV-3 (576p) [TV3.ru@SD] http://31.148.5.241/kanal_15/index.m3u8"
+     "channel": "Fox WFTX-TV (720p) [Fox.us@WFTXTV] https://content.uplynk.com/channel/8975f81e6efd4e609873c3e8e25c7756.m3u8"
     },
     {
      "changes": {
       "name": [
-       "TVM Internacional (480p) [Not 24/7]",
-       "TVM Internacional (1080p) [Not 24/7]"
-      ],
-      "url": [
-       "http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8",
-       "https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8"
+       "Fox WFXT (1080p) [Geo-blocked]",
+       "Fox (United States) WFXT (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "TVM Internacional (480p) [Not 24/7] [TVMInternacional.mz@SD] http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8"
+     "channel": "Fox WFXT (1080p) [Geo-blocked] [Fox.us@WFXT] https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8"
     },
     {
      "changes": {
       "name": [
-       "USA Network (720p)",
-       "USA Network (1080p)"
-      ],
-      "url": [
-       "http://200.32.231.178/USA_NETWORK/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8"
+       "Fox WHBQ-TV (1080p)",
+       "Fox (United States) WHBQ-TV (1080p)"
       ]
      },
-     "channel": "USA Network (720p) [USANetwork.us@East] http://200.32.231.178/USA_NETWORK/index.m3u8"
+     "channel": "Fox WHBQ-TV (1080p) [Fox.us@WHBQTV] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg02104-imagicommcommun-whbqbreaking-ono/playlist.m3u8"
     },
     {
      "changes": {
-      "url": [
-       "http://92.114.85.87:8001/play/a00x/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8"
-      ]
-     },
-     "channel": "Viasat Epic Drama Poland (1080p) [ViasatEpicDrama.uk@Poland] http://92.114.85.87:8001/play/a00x/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"WELT.de@SD\" tvg-logo=\"https://i.imgur.com/s4TZoxx.png\"",
-       " tvg-id=\"WELT.de@SD\" tvg-logo=\"https://i.imgur.com/s4TZoxx.png\" http-referrer=\"https://s5.hopslan.com\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-referrer=https://s5.hopslan.com', '#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36')"
-      ],
       "name": [
-       "WELT",
-       "WELT (576p)"
-      ],
-      "url": [
-       "https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8",
-       "https://s5.hopslan.com/N240/tracks-v1a1/rewind-150.m3u8"
+       "Fox WHNS (1080p) [Geo-blocked]",
+       "Fox (United States) WHNS (1080p) [Geo-blocked]"
       ]
      },
-     "channel": "WELT [WELT.de@SD] https://dash4.antik.sk/live/test_welt_tizen/playlist.m3u8"
+     "channel": "Fox WHNS (1080p) [Geo-blocked] [Fox.us@WHNS] https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c31-amgplt0022/playlist.m3u8"
     },
     {
      "changes": {
-      "url": [
-       "http://103.151.60.162:2122/play/a00p/index.m3u8?hls",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8"
+      "name": [
+       "Fox WITI (1080p)",
+       "Fox (United States) WITI (1080p)"
       ]
      },
-     "channel": "WWE Network (1080p) [WWENetwork.us@SD] http://103.151.60.162:2122/play/a00p/index.m3u8?hls"
+     "channel": "Fox WITI (1080p) [Fox.us@WITI] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WJBK (1080p)",
+       "Fox (United States) WJBK (1080p)"
+      ]
+     },
+     "channel": "Fox WJBK (1080p) [Fox.us@WJBK] https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WNYW (1080p)",
+       "Fox (United States) WNYW (1080p)"
+      ]
+     },
+     "channel": "Fox WNYW (1080p) [Fox.us@WNYW] https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WTTG (1080p)",
+       "Fox (United States) WTTG (1080p)"
+      ]
+     },
+     "channel": "Fox WTTG (1080p) [Fox.us@WTTG] https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WTVT (1080p)",
+       "Fox (United States) WTVT (1080p)"
+      ]
+     },
+     "channel": "Fox WTVT (1080p) [Fox.us@WTVT] https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WTXF-TV (1080p)",
+       "Fox (United States) WTXF-TV (1080p)"
+      ]
+     },
+     "channel": "Fox WTXF-TV (1080p) [Fox.us@WTXFTV] https://amg00488-foxdigital-fox29philadelphiawtx-vizious-x0v1b.amagi.tv/playlist/amg00488-foxdigital-fox29philadelphiawtx-vizious/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WVUE-DT (1080p) [Geo-blocked]",
+       "Fox (United States) WVUE-DT (1080p) [Geo-blocked]"
+      ]
+     },
+     "channel": "Fox WVUE-DT (1080p) [Geo-blocked] [Fox.us@WVUEDT] https://amg00312-amg00312c34-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c34-amgplt0022/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WXIX-TV (1080p) [Geo-blocked]",
+       "Fox (United States) WXIX-TV (1080p) [Geo-blocked]"
+      ]
+     },
+     "channel": "Fox WXIX-TV (1080p) [Geo-blocked] [Fox.us@WXIXTV] https://amg00312-amg00312c56-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c56-amgplt0022/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WXMI (1080p)",
+       "Fox (United States) WXMI (1080p)"
+      ]
+     },
+     "channel": "Fox WXMI (1080p) [Fox.us@WXMI] https://amg01438-amg01438c37-vizio-us-10912.playouts.now.amagi.tv/playlist.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Fox WXXV-TV (720p)",
+       "Fox (United States) WXXV-TV (720p)"
+      ]
+     },
+     "channel": "Fox WXXV-TV (720p) [Fox.us@WXXVTV] https://townnews.g-mana.live/media/c8c354e0-672f-4368-a17d-a862ee98af4a/main.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Historia HD (1080p)",
+       "Historia HD (576p)"
+      ],
+      "url": [
+       "https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8",
+       "http://edge02.cdn.omxx.net/live/es/es/unit/historia/index.m3u8"
+      ]
+     },
+     "channel": "Historia HD (1080p) [Historia.es@HD] https://d1k3vzh2ivy22k.cloudfront.net/Historia1080.m3u8"
+    },
+    {
+     "changes": {
+      "name": [
+       "Nicktoons Scandinavia (1080p)",
+       "Nicktoons Scandinavia (576p)"
+      ]
+     },
+     "channel": "Nicktoons Scandinavia (1080p) [NicktoonsScandinavia.nl@SD] http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8"
     }
    ],
    "user_deleted": []
@@ -3711,33 +3198,24 @@
   "header_cur": "#EXTM3U x-tvg-url=\"https://raw.githubusercontent.com/n86cc/IPTV/epg/guide.xml.gz\"",
   "header_up": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\"",
   "stats": {
-   "added": 54,
-   "current": 10527,
-   "final": 10641,
-   "hidden_before": 1846,
+   "added": 10,
+   "current": 10641,
+   "final": 10664,
+   "hidden_before": 1754,
    "kept_manual": 3,
-   "left_out_dead": 1754,
-   "purged": 32,
-   "removed_upstream": 962,
-   "unchanged": 11346,
-   "updated": 65,
-   "upstream": 11465,
-   "urls_dead_tonight": 1904,
+   "left_out_dead": 1741,
+   "purged": 0,
+   "removed_upstream": 927,
+   "unchanged": 11432,
+   "updated": 36,
+   "upstream": 11478,
+   "urls_dead_tonight": 1946,
    "user_deleted": 0
   }
  },
  "sport.m3u": {
   "changes": {
-   "added": [
-    "beIN Sports USA (1080p) [beINSportsUSA.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
-    "CBS Sports Network USA HD (1080p) [CBSSportsNetworkUSA.us@HD] http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8",
-    "Digi Sport 2 HD (1080i) [DigiSport2.ro@HD] http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_2_hd/index.m3u8",
-    "MLB Network (1080p) [MLBNetwork.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
-    "NBC Sports Boston (1080p) [NBCSportsBoston.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
-    "NBC Sports California Plus (1080p) [Not 24/7] [NBCSportsCaliforniaPlus.us@HD] http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8",
-    "NFL RedZone (1080p) [Not 24/7] [NFLRedZone.us@SD] http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
-    "Videoland Sports [VideolandSports.tw@SD] http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport"
-   ],
+   "added": [],
    "left_out_dead": [
     "Arena Sport 1 [ArenaSport1.sk@SD] http://88.212.15.50/live/test_arenasport/playlist.m3u8 (13 nights, dead:503)",
     "Arena Sport 2 [ArenaSport2.sk@SD] http://88.212.15.50/live/test_arenasport_dva/playlist.m3u8 (20 nights, dead:503)",
@@ -3835,17 +3313,10 @@
     "Willow (720p) [Willow.us@SD] https://tvsen5.aynaott.com/willowhd/index.m3u8 (6 nights, dead:404)"
    ],
    "manual": [],
-   "purged": [
-    "Belarus-5 HD (1080p) [Belarus5.by@HD] http://178.124.179.122:8080/BT5/index.m3u8",
-    "Canal do Inter (720p) [Not 24/7] [CanaldoInter.br@SD] https://video01.soultv.com.br/internacional/internacional/playlist.m3u8",
-    "Okko Futbol (576p) [OkkoFutbol.ru@SD] http://178.124.179.122:8080/Setanta1/index.m3u8",
-    "Sporty TV [SportyTV.cz@SD] https://dash2.antik.sk/live/sporty_tv/index.m3u8",
-    "viju+ Sport (576p) [vijuPlusSport.ru@SD] http://31.148.5.241/Viasat_Sport/index.m3u8"
-   ],
+   "purged": [],
    "removed_upstream": [
     "ADO TV (720p) [ADOTV.bj@SD] https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
     "Arena Sport 1 Premium (Serbia) (360p) [ArenaSport1Premium.rs@SD] http://telekomsrbije.com:2095/play/lhpjmkfVyhON1JAiZCx7vmRdlEHaaMaQAQw3LRAakpnghBMtR57sXXgLEXZF8gVD",
-    "beIN Sports English 3 (576p) [beINSportsEnglish3.qa@SD] http://27.124.71.27/beIN_Sports_3/index.m3u8",
     "Canal+ Sport 2 [CanalPlusSport2.pl@SD] http://57.129.96.133:888/stream/94/index.m3u8",
     "Canal+ Sport 3 [CanalPlusSport3.pl@SD] http://57.129.96.133:888/stream/93/index.m3u8",
     "Canal+ Sport 4 [CanalPlusSport4.pl@SD] http://57.129.96.133:888/stream/95/index.m3u8",
@@ -3923,8 +3394,7 @@
     "Tigo Sports (Paraguay) [TigoSports.py@SD] http://45.134.141.161:2200/ARG/Tigo_Sports/tracks-v1a1/mono.m3u8",
     "Trace Sport Stars Russia (720p) [TraceSportStars.fr@Russia] https://stream8.cinerama.uz/1274/tracks-v1a1/mono.m3u8",
     "Unite8 Sports 2 (576p) [Unite8Sports2.in@SD] http://103.151.60.162:2122/play/a01m/index.m3u8?hls",
-    "Belarus-5 HD (1080p) [Belarus5.by@HD] http://178.124.179.122:8080/BT5/index.m3u8",
-    "Canal do Inter (720p) [Not 24/7] [CanaldoInter.br@SD] https://video01.soultv.com.br/internacional/internacional/playlist.m3u8",
+    "beIN Sports English 3 (576p) [beINSportsEnglish3.qa@SD] http://27.124.71.27/beIN_Sports_3/index.m3u8",
     "Canal+ Golf [CanalPlusGolf.at@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448",
     "Eleven Sports 1 [ElevenSports1.pl@SD] http://92.114.85.87:8002/play/a00e/index.m3u8",
     "Eleven Sports 2 (1080p) [ElevenSports2.pl@SD] http://92.114.85.87:8002/play/a00f/index.m3u8",
@@ -3932,151 +3402,29 @@
     "Eleven Sports 4 (1080p) [ElevenSports4.pl@SD] http://92.114.85.87:8002/play/a00h/index.m3u8",
     "ESPN 5 Latin America (1080p) [ESPN5LatinAmerica.us@South] http://181.78.12.119:16123/play/ch19/index.m3u8",
     "Eurosport (Norway) [Eurosport.no@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
-    "Okko Futbol (576p) [OkkoFutbol.ru@SD] http://178.124.179.122:8080/Setanta1/index.m3u8",
     "Sky Sports Football [SkySportsFootball.uk@SD] https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-    "Sporty TV [SportyTV.cz@SD] https://dash2.antik.sk/live/sporty_tv/index.m3u8",
     "TNT Sports (Argentina) [TNTSports.ar@HD] http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
     "TNT Sports (Argentina) SD (576p) [TNTSports.ar@SD] http://181.78.79.131:8000/play/a0mo",
-    "TV 2 Sport [TV2Sport.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942",
-    "viju+ Sport (576p) [vijuPlusSport.ru@SD] http://31.148.5.241/Viasat_Sport/index.m3u8"
+    "TV 2 Sport [TV2Sport.dk@SD] https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942"
    ],
-   "updated": [
-    {
-     "changes": {
-      "name": [
-       "Digi Sport 1 HD (1080p)",
-       "Digi Sport 1 HD (1080i)"
-      ],
-      "url": [
-       "http://92.83.151.161:8808/play/a041/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_1_hd/index.m3u8"
-      ]
-     },
-     "channel": "Digi Sport 1 HD (1080p) [DigiSport1.ro@HD] http://92.83.151.161:8808/play/a041/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_3/index.m3u8"
-      ]
-     },
-     "channel": "Digi Sport 3 (576i) [DigiSport3.ro@SD] https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://92.83.151.161:8808/play/a04d/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/ro/ro/unit/digi_sport_4/index.m3u8"
-      ]
-     },
-     "channel": "Digi Sport 4 (1080i) [DigiSport4.ro@SD] http://92.83.151.161:8808/play/a04d/index.m3u8"
-    },
-    {
-     "changes": {
-      "attrs": [
-       " tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\"",
-       " tvg-id=\"ESPN5LatinAmerica.us@South\" tvg-logo=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png\" http-user-agent=\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18\""
-      ],
-      "extra": [
-       "()",
-       "('#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36 VLC/3.0.18 LibVLC/3.0.18',)"
-      ],
-      "name": [
-       "ESPN 5 Latin America (1080p)",
-       "ESPN 5 Latin America (720p)"
-      ],
-      "url": [
-       "https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8",
-       "https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8"
-      ]
-     },
-     "channel": "ESPN 5 Latin America (1080p) [ESPN5LatinAmerica.us@South] https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8"
-    },
-    {
-     "changes": {
-      "name": [
-       "Golf Channel (United States) (576p)",
-       "Golf Channel (United States) (1080p)"
-      ],
-      "url": [
-       "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8"
-      ]
-     },
-     "channel": "Golf Channel (United States) (576p) [GolfChannel.us@SD] https://tvsen6.aynaott.com/golfchannel/index.m3u8"
-    },
-    {
-     "changes": {
-      "name": [
-       "Match! Ultra (1080p)",
-       "Match! Ultra (576p)"
-      ],
-      "url": [
-       "http://31.148.5.241/kanal_3/index.m3u8",
-       "http://45.132.87.69:8080/match/index.m3u8"
-      ]
-     },
-     "channel": "Match! Ultra (1080p) [MatchUltra.ru@4K] http://31.148.5.241/kanal_3/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "https://nhl-firetv.amagi.tv/playlist.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8"
-      ]
-     },
-     "channel": "NHL Network (1080p) [NHLNetwork.us@SD] https://nhl-firetv.amagi.tv/playlist.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://178.124.179.122:8080/SportTV/mpegts",
-       "http://media1.skifnet.by/sporttv/index.m3u8"
-      ]
-     },
-     "channel": "Sport TV (1080p) [SportTV.by@SD] http://178.124.179.122:8080/SportTV/mpegts"
-    },
-    {
-     "changes": {
-      "name": [
-       "USA Network (720p)",
-       "USA Network (1080p)"
-      ],
-      "url": [
-       "http://200.32.231.178/USA_NETWORK/index.m3u8",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8"
-      ]
-     },
-     "channel": "USA Network (720p) [USANetwork.us@East] http://200.32.231.178/USA_NETWORK/index.m3u8"
-    },
-    {
-     "changes": {
-      "url": [
-       "http://103.151.60.162:2122/play/a00p/index.m3u8?hls",
-       "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8"
-      ]
-     },
-     "channel": "WWE Network (1080p) [WWENetwork.us@SD] http://103.151.60.162:2122/play/a00p/index.m3u8?hls"
-    }
-   ],
+   "updated": [],
    "user_deleted": []
   },
   "header_cur": "#EXTM3U",
   "header_up": "#EXTM3U x-tvg-url=\"https://epg.kanya.io/us/guide.xml.gz\"",
   "stats": {
-   "added": 8,
-   "current": 539,
+   "added": 0,
+   "current": 544,
    "final": 544,
-   "hidden_before": 96,
+   "hidden_before": 94,
    "kept_manual": 0,
    "left_out_dead": 94,
-   "purged": 5,
-   "removed_upstream": 96,
-   "unchanged": 529,
-   "updated": 10,
+   "purged": 0,
+   "removed_upstream": 91,
+   "unchanged": 547,
+   "updated": 0,
    "upstream": 547,
-   "urls_dead_tonight": 106,
+   "urls_dead_tonight": 96,
    "user_deleted": 0
   },
   "union": {
