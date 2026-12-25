@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """
 build_guide.py - build guide.xml.gz (XMLTV) for Bro's three playlists.
 
@@ -26,14 +25,44 @@ after now-1d and start before now+1d.
 
 Usage: python3 build_guide.py [--repo-dir .] [--out guide.xml.gz] [--cache DIR]
 """
-import http.client, zlib
-import argparse, collections, datetime as dt, gzip, os, re, sys, time, urllib.request, json
+import argparse
+import collections
+import datetime as dt
+import gzip
+import http.client
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
 import xml.etree.ElementTree as ET
+import zlib
+from collections.abc import Iterator
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
 from functools import lru_cache
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from typing import TypedDict, cast
 from xml.sax.saxutils import escape, quoteattr
+from zoneinfo import ZoneInfo
+
+
+@dataclass(init=False)
+class Arguments(argparse.Namespace):
+    repo_dir: str
+    out: str
+    cache: str
+    report: str | None
+    prepare_grab: str | None
+
+
+class ChannelInfo(TypedDict):
+    name: str
+    urlkeys: set[tuple[str, str]]
+    lists: set[str]
+
 
 LISTS = ["iptv-org-dansk-all.m3u", "sport.m3u", "iptv-org-index-all.m3u"]
 EPG = "https://epgshare01.online/epgshare01/epg_ripper_"
@@ -60,7 +89,7 @@ DK_TZ = ZoneInfo("Europe/Copenhagen")
 UA = "Mozilla/5.0 (n86cc/IPTV guide builder)"
 
 
-def norm_id(i):
+def norm_id(i: str):
     i = i.split("@")[0].lower()
     m = re.match(r"^(.*)\.([a-z]{2})\d*$", i)
     if m:
@@ -68,19 +97,19 @@ def norm_id(i):
     return re.sub(r"[^a-z0-9]", "", i)
 
 
-def norm_name(n):
+def norm_name(n: str):
     n = re.sub(r"\(.*?\)|\[.*?\]", " ", n.lower())
     n = re.sub(r"\b(hd|fhd|uhd|4k|sd|tv|channel)\b", " ", n)
     return re.sub(r"[^a-z0-9]", "", n)
 
 
-def id_country(i):
+def id_country(i: str):
     m = re.match(r"^.*\.([a-z]{2})\d*$", i.split("@")[0].lower())
     return m.group(1) if m else None
 
 
-def read_lists(repo):
-    chans = collections.OrderedDict()      # tvg-id -> {"name":..., "urlkeys": set(), "lists": set()}
+def read_lists(repo: str | Path):
+    chans: dict[str, ChannelInfo] = {}      # tvg-id -> {"name":..., "urlkeys": set(), "lists": set()}
     for lst in LISTS:
         lines = (Path(repo) / lst).read_text(encoding="utf-8", errors="replace").splitlines()
         for n, line in enumerate(lines):
@@ -106,40 +135,42 @@ def read_lists(repo):
     return chans
 
 
-def fetch(key, url, cache):
+def fetch(key: str, url: str, cache: str | Path) -> Path:
     path = Path(cache) / (key + ".xml.gz")
     tag = path.with_suffix(".etag")
     headers = {"User-Agent": UA}
     if path.exists() and tag.exists():
         headers["If-None-Match"] = tag.read_text().strip()
     tmp = path.with_suffix(".part")
-    for attempt in range(3):
+    attempt = 0
+    while True:
         try:
             req = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(req, timeout=60) as r, tmp.open("wb") as f:
+            with cast(http.client.HTTPResponse, urllib.request.urlopen(req, timeout=60)) as r, tmp.open("wb") as f:
                 while chunk := r.read(1 << 20):
-                    f.write(chunk)
+                    _ = f.write(chunk)
                 etag = r.headers.get("ETag")
             tag.unlink(missing_ok=True)
-            tmp.replace(path)
+            _ = tmp.replace(path)
             if etag:
-                tag.write_text(etag)
+                _ = tag.write_text(etag)
             return path
         except urllib.error.HTTPError as exc:
             exc.close()
             if exc.code == 304 and path.exists():
                 return path
-            error = exc
-        except (OSError, EOFError, http.client.HTTPException) as exc:
-            error = exc
+            if attempt == 2:
+                raise
+        except (OSError, EOFError, http.client.HTTPException):
+            if attempt == 2:
+                raise
         finally:
             tmp.unlink(missing_ok=True)
-        if attempt < 2:
-            time.sleep(5)
-    raise error
+        attempt += 1
+        time.sleep(5)
 
 
-def load_source(key, url, cache, lo, hi):
+def load_source(key: str, url: str, cache: str | Path, lo: dt.datetime, hi: dt.datetime) -> tuple[Path | None, dict[str, list[str]], str | None]:
     local = url.startswith("file://")
     try:
         path = Path(url[7:]) if local else fetch(key, url, cache)
@@ -154,14 +185,14 @@ def load_source(key, url, cache, lo, hi):
         return None, {}, f"{type(exc).__name__}: {exc}"
 
 
-def opener(path):
+def opener(path: Path):
     with open(path, "rb") as f:
         magic = f.read(2)
     return gzip.open(path, "rb") if magic == b"\x1f\x8b" else open(path, "rb")
 
 
 @lru_cache(maxsize=32768)
-def parse_time(s):
+def parse_time(s: str | None):
     s = (s or "").strip()
     try:
         t = dt.datetime.strptime(s[:14], "%Y%m%d%H%M%S")
@@ -177,13 +208,13 @@ def parse_time(s):
             t -= sign * dt.timedelta(hours=hours, minutes=minutes)
         except OverflowError:
             return None
-    return t.replace(tzinfo=dt.timezone.utc)
+    return t.replace(tzinfo=dt.UTC)
 
 
-def elements(path):
+def elements(path: Path):
     # Detach processed entries from the root as well as clearing their children.
     with opener(path) as stream:
-        events = ET.iterparse(stream, events=("start", "end"))
+        events = cast(Iterator[tuple[str, ET.Element]], ET.iterparse(stream, events=("start", "end")))
         _, root = next(events)
         if root.tag != "tv":
             raise ValueError("expected XMLTV root")
@@ -194,9 +225,10 @@ def elements(path):
                 root.clear()
 
 
-def channel_ids(path, lo, hi):
+def channel_ids(path: Path, lo: dt.datetime, hi: dt.datetime):
     """id -> [display-names], only channels with programmes inside the window."""
-    ids, cnt = {}, collections.Counter()
+    ids: dict[str, list[str]] = {}
+    cnt: collections.Counter[str] = collections.Counter()
     for el in elements(path):
         if el.tag == "channel":
             ids[el.get("id", "")] = [d.text or "" for d in el.findall("display-name")]
@@ -207,7 +239,7 @@ def channel_ids(path, lo, hi):
     return {i: n for i, n in ids.items() if cnt[i]} | {i: [] for i in cnt if i not in ids}
 
 
-def prepare_grab(repo, output):
+def prepare_grab(repo: str | Path, output: str | Path):
     """Keep inactive definitions in Git, but only fetch active feeds."""
     channels = read_lists(repo)
     tree = ET.parse(Path(repo) / ".iptv-sync" / "grab.channels.xml")
@@ -224,26 +256,27 @@ def prepare_grab(repo, output):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--repo-dir", default=".")
-    ap.add_argument("--out", default="guide.xml.gz")
-    ap.add_argument("--cache", default="/tmp/epg-cache")
-    ap.add_argument("--report", default=None)
-    ap.add_argument("--prepare-grab", metavar="FILE", help="write active grabber definitions and exit")
-    a = ap.parse_args()
+    _ = ap.add_argument("--repo-dir", default=".")
+    _ = ap.add_argument("--out", default="guide.xml.gz")
+    _ = ap.add_argument("--cache", default="/tmp/epg-cache")
+    _ = ap.add_argument("--report", default=None)
+    _ = ap.add_argument("--prepare-grab", metavar="FILE", help="write active grabber definitions and exit")
+    a = ap.parse_args(namespace=Arguments())
     if a.prepare_grab:
         prepare_grab(a.repo_dir, a.prepare_grab)
         return
     t0 = time.monotonic()
     os.makedirs(a.cache, exist_ok=True)
-    now = dt.datetime.now(dt.timezone.utc)
+    now = dt.datetime.now(dt.UTC)
     lo, hi = now - PAST, now + FUTURE
 
     chans = read_lists(a.repo_dir)
     print(f"{len(chans)} unique tvg-ids in the lists", flush=True)
 
     print("Downloading sources:", flush=True)
-    paths = {}
-    cids, errors = {}, {}
+    paths: dict[str, Path | None] = {}
+    cids: dict[str, dict[str, list[str]]] = {}
+    errors: dict[str, str] = {}
     with ThreadPoolExecutor(max_workers=4) as pool:
         tasks = {k: pool.submit(load_source, k, u, a.cache, lo, hi) for k, u in SOURCES}
         for k, task in tasks.items():
@@ -253,8 +286,8 @@ def main():
                 print(f"  {k}: skipped: {error}", flush=True)
 
     # source channel (key, id) -> list of tvg-ids
-    want = collections.defaultdict(list)
-    matched = {}
+    want: collections.defaultdict[tuple[str, str], list[str]] = collections.defaultdict(list)
+    matched: dict[str, str] = {}
     for tid, c in chans.items():
         for key, sid in sorted(c["urlkeys"]):
             if paths.get(key) and sid in cids[key]:
@@ -269,7 +302,7 @@ def main():
     normalized = {tid: norm_id(tid) for tid in chans}
     counts = collections.Counter(normalized.values())
     for key in ID_SOURCES:
-        byn = collections.defaultdict(list)
+        byn: collections.defaultdict[str, list[str]] = collections.defaultdict(list)
         for sid in cids.get(key, {}):
             byn[norm_id(sid)].append(sid)
         for tid, nid in normalized.items():
@@ -281,7 +314,7 @@ def main():
                 matched[tid] = key
 
     # fallback: normalised display-name (unique names only; country must agree if both known)
-    byname = {}
+    byname: dict[str, list[str]] = {}
     for tid, c in chans.items():
         key_ = norm_name(c["name"])
         if len(key_) >= 3:
@@ -289,7 +322,7 @@ def main():
     for key in NAME_SOURCES:
         if not paths.get(key):
             continue
-        idx = collections.defaultdict(set)
+        idx: collections.defaultdict[str, set[str]] = collections.defaultdict(set)
         for sid, names in cids[key].items():
             for n in names:
                 nn = norm_name(n)
@@ -314,25 +347,25 @@ def main():
     # Dedup pairs with the same channel, start, stop and title; keep the richer copy.
     # Same timeslot with different titles (e.g. translations) is kept as unique.
     tmp = a.out + ".tmp"
-    have = collections.Counter()           # tvg-id -> programmes written
-    today = collections.Counter()
+    have: collections.Counter[str] = collections.Counter()           # tvg-id -> programmes written
+    today: collections.Counter[str] = collections.Counter()
     dk_today = now.astimezone(DK_TZ).date()
     nprog = 0
     with gzip.open(tmp, "wt", encoding="utf-8", compresslevel=6) as out:
-        out.write('<?xml version="1.0" encoding="UTF-8"?>\n')
-        out.write('<tv generator-info-name="n86cc/IPTV build_guide.py" '
-                  f'date="{now:%Y%m%d%H%M%S} +0000">\n')
+        _ = out.write('<?xml version="1.0" encoding="UTF-8"?>\n')
+        _ = out.write(f'<tv generator-info-name="n86cc/IPTV build_guide.py" date="{now:%Y%m%d%H%M%S} +0000">\n')
         for tid, c in chans.items():
             if tid in matched:
-                out.write(f'<channel id={quoteattr(tid)}><display-name>{escape(c["name"])}</display-name></channel>\n')
+                _ = out.write(f'<channel id={quoteattr(tid)}><display-name>{escape(c["name"])}</display-name></channel>\n')
         for key, _ in SOURCES:
-            if not paths.get(key):
+            path = paths.get(key)
+            if not path:
                 continue
             keyed = {sid: tids for (k, sid), tids in want.items() if k == key}
             if not keyed:
                 continue
-            best = {}  # Each tvg-id belongs to exactly one source.
-            for el in elements(paths[key]):
+            best: dict[tuple[str, dt.datetime, dt.datetime | None, str], tuple[tuple[int, int], str, dt.datetime, dt.datetime | None]] = {}  # Each tvg-id belongs to exactly one source.
+            for el in elements(path):
                 if el.tag != "programme":
                     continue
                 tids = keyed.get(el.get("channel", ""))
@@ -350,29 +383,30 @@ def main():
                             if prev is None or score > prev[0]:
                                 best[dkey] = (score, line, s, e)
             for (tid, _st, _sp, _title), (_score, line, s, e) in best.items():
-                out.write(line)
+                _ = out.write(line)
                 have[tid] += 1
                 nprog += 1
                 if s.astimezone(DK_TZ).date() == dk_today or (s <= now and (e or s) >= now):
                     today[tid] += 1
-        out.write("</tv>\n")
+        _ = out.write("</tv>\n")
     if nprog < MIN_PROGRAMMES:
         os.remove(tmp)
         sys.exit(f"Only {nprog} programmes - refusing to publish a near-empty guide")
     os.replace(tmp, a.out)
 
+    list_stats: dict[str, dict[str, int]] = {}
     rep = {"built_utc": now.strftime("%Y-%m-%d %H:%M"), "seconds": round(time.monotonic() - t0),
            "size_bytes": os.path.getsize(a.out), "programmes": nprog,
            "source_errors": errors,
            "sources": {k: bool(p) for k, p in paths.items()},
-           "matched_by_source": dict(collections.Counter(matched.values())), "lists": {}}
+           "matched_by_source": dict(collections.Counter(matched.values())), "lists": list_stats}
     for lst in LISTS:
         ids = [t for t, c in chans.items() if lst in c["lists"]]
-        rep["lists"][lst] = {"tvg_ids": len(ids), "with_guide": sum(1 for t in ids if have[t]),
+        list_stats[lst] = {"tvg_ids": len(ids), "with_guide": sum(1 for t in ids if have[t]),
                              "with_programmes_today": sum(1 for t in ids if today[t])}
     print(json.dumps(rep, indent=1))
     if a.report:
-        Path(a.report).write_text(json.dumps(rep, indent=1), encoding="utf-8")
+        _ = Path(a.report).write_text(json.dumps(rep, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
